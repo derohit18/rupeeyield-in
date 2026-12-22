@@ -123,7 +123,8 @@ function parseRateScanBankTable($, { parserName, specialRe = /(333|444|555|680|7
       schemeName && !tenureRaw.toLowerCase().includes(schemeName.toLowerCase().slice(0, 10))
         ? `${schemeName} (${tenureRaw})`
         : tenureRaw;
-    const isSpecial = specialRe.test(label);
+    const isExclusion = /\bexcept\b|\babove\s+3000\s+days\b/i.test(label);
+    const isSpecial = !isExclusion && specialRe.test(label);
     const ncRate = nonCallableByTenure.get(tenureRaw.toLowerCase()) ?? null;
     const sl = makeSlab(label, g, s ?? +(g + 0.5).toFixed(2), {
       superSeniorRate: ssr,
@@ -150,6 +151,67 @@ export const SECONDARY_SOURCES = {
     label: 'RateScan.in',
     parse($) {
       return parseRateScanBankTable($, { parserName: 'ratescan-pnb-v1' });
+    },
+  },
+  bob: {
+    url: 'https://ratescan.in/bank/bob/fixed-deposit-interest-rates/',
+    label: 'RateScan.in',
+    parse($) {
+      return parseRateScanBankTable($, {
+        parserName: 'ratescan-bob-v1',
+        specialRe: /(333|444|555|680|777|golden|square|tiranga|green|tax\s*sav)/i,
+      });
+    },
+  },
+  bom: {
+    url: 'https://www.bankbazaar.com/fixed-deposit/bank-of-maharashtra-fixed-deposit-rate.html',
+    label: 'BankBazaar',
+    parse($) {
+      const slabs = [];
+      // T0: Regular retail FD slabs (no Sr column -> official +0.50% senior bonus)
+      for (const r of getTableRows($, $('table').eq(0))) {
+        if (r.length < 2 || /^(period|tenure|deposit)/i.test(r[0])) continue;
+        const g = parseRate(r[1]);
+        if (g === null) continue;
+        const cleanLabel = cleanText(r[0]).replace(/Above(?=\d)/i, 'Above ');
+        const sl = makeSlab(cleanLabel, g, +(g + 0.5).toFixed(2));
+        if (sl) slabs.push(sl);
+      }
+      // T1: Special schemes (400 Days, 1777 days Green Deposit — note rates may omit '%')
+      for (const r of getTableRows($, $('table').eq(1))) {
+        if (r.length < 2 || /^(period|tenure|deposit)/i.test(r[0])) continue;
+        const rawRate = String(r[1] || '').includes('%') ? r[1] : `${cleanText(r[1])}%`;
+        const g = parseRate(rawRate);
+        if (g === null) continue;
+        const label = cleanText(r[0]);
+        const is400 = /400/i.test(label);
+        const sl = makeSlab(label, g, +(g + 0.5).toFixed(2), {
+          superSeniorRate: is400 ? +(g + 0.75).toFixed(2) : null,
+          isSpecial: true,
+        });
+        if (sl) slabs.push(sl);
+      }
+      return { slabs, parserName: 'bankbazaar-bom-v1' };
+    },
+  },
+  psb: {
+    url: 'https://ratescan.in/bank/psb/fixed-deposit-interest-rates/',
+    label: 'RateScan.in',
+    parse($) {
+      return parseRateScanBankTable($, {
+        parserName: 'ratescan-psb-v1',
+        specialRe: /(333|400|444|555|666|777|999|dhan|green|tax\s*sav)/i,
+      });
+    },
+  },
+  ucobank: {
+    url: 'https://ratescan.in/bank/uco/fixed-deposit-interest-rates/',
+    label: 'RateScan.in',
+    parse($) {
+      return parseRateScanBankTable($, {
+        parserName: 'ratescan-uco-v1',
+        specialRe: /(333|444|535|555|1000|2000|3000|green|tax\s*sav)/i,
+      });
     },
   },
   union: {

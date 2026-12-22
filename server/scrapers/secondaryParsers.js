@@ -68,7 +68,90 @@ function parsePaisabazaarHighlights($, srBonus = 0.5, tableMatcher = null) {
   return slabs;
 }
 
+function parseRateScanBankTable($, { parserName, specialRe = /(333|444|555|680|777|amrit|sapta|green|tax\s*sav)/i }) {
+  const slabs = [];
+  const nonCallableByTenure = new Map();
+  const t0 = $('table').eq(0);
+  let effectiveDate = null;
+
+  const headerText = cleanText(t0.find('tr').eq(0).text());
+  const hasSuperSr = /super\s*sr/i.test(headerText);
+  const idxApplies = hasSuperSr ? 4 : 3;
+  const idxEff = hasSuperSr ? 5 : 4;
+  const rows = t0.find('tr').toArray().slice(1);
+
+  // Pass 1: collect non-callable / Uttam rates keyed by normalized tenure
+  for (const tr of rows) {
+    const tds = $(tr).find('td');
+    if (tds.length <= idxApplies) continue;
+    const isNc = tds.eq(0).find('.dep-nc').length > 0;
+    const schemeName = cleanText(tds.eq(0).find('.bank-short').text());
+    const appliesTo = cleanText(tds.eq(idxApplies).text());
+    const isUttam = /uttam/i.test(schemeName);
+    if (!isNc && !isUttam) continue;
+    if (!/(below\s*₹?\s*3\s*crore|₹?\s*1,00,01,000|above\s*₹?\s*1\s*crore|₹?\s*1\s*crore\s*and\s*above)/i.test(appliesTo)) continue;
+    const tenureRaw = cleanText(tds.eq(0).find('.tnr').text());
+    const gNc = parseRate(tds.eq(1).text());
+    if (tenureRaw && gNc !== null) {
+      nonCallableByTenure.set(tenureRaw.toLowerCase(), gNc);
+    }
+  }
+
+  // Pass 2: collect retail callable slabs (< ₹3 crore or Any amount, excluding ₹1 Cr+ non-callable tiers)
+  for (const tr of rows) {
+    const tds = $(tr).find('td');
+    if (tds.length <= idxEff) continue;
+    const isNc = tds.eq(0).find('.dep-nc').length > 0;
+    const schemeName = cleanText(tds.eq(0).find('.bank-short').text());
+    if (isNc || /uttam/i.test(schemeName)) continue;
+
+    const appliesTo = cleanText(tds.eq(idxApplies).text());
+    if (!/(below\s*₹?\s*3\s*crore|any\s+amount)/i.test(appliesTo)) continue;
+    if (/(above\s*₹?\s*1\s*crore|₹?\s*1,00,01,000)/i.test(appliesTo)) continue;
+
+    const tenureRaw = cleanText(tds.eq(0).find('.tnr').text());
+    const g = parseRate(tds.eq(1).text());
+    const s = parseRate(tds.eq(2).text());
+    const ssr = hasSuperSr ? parseRate(tds.eq(3).text()) : null;
+    if (!tenureRaw || g === null) continue;
+
+    const effText = cleanText(tds.eq(idxEff).text());
+    const dateMatch = effText.match(/(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})/);
+    if (dateMatch && !effectiveDate) effectiveDate = dateMatch[1];
+
+    const label =
+      schemeName && !tenureRaw.toLowerCase().includes(schemeName.toLowerCase().slice(0, 10))
+        ? `${schemeName} (${tenureRaw})`
+        : tenureRaw;
+    const isSpecial = specialRe.test(label);
+    const ncRate = nonCallableByTenure.get(tenureRaw.toLowerCase()) ?? null;
+    const sl = makeSlab(label, g, s ?? +(g + 0.5).toFixed(2), {
+      superSeniorRate: ssr,
+      isSpecial,
+      nonCallableRate: ncRate,
+      days: parseTenureDays(tenureRaw),
+    });
+    if (sl) slabs.push(sl);
+  }
+
+  return { slabs, effectiveDate, parserName };
+}
+
 export const SECONDARY_SOURCES = {
+  sbi: {
+    url: 'https://ratescan.in/bank/sbi/fixed-deposit-interest-rates/',
+    label: 'RateScan.in',
+    parse($) {
+      return parseRateScanBankTable($, { parserName: 'ratescan-sbi-v1' });
+    },
+  },
+  pnb: {
+    url: 'https://ratescan.in/bank/pnb/fixed-deposit-interest-rates/',
+    label: 'RateScan.in',
+    parse($) {
+      return parseRateScanBankTable($, { parserName: 'ratescan-pnb-v1' });
+    },
+  },
   union: {
     url: 'https://www.bankbazaar.com/fixed-deposit/union-bank-fixed-deposit-rate.html',
     label: 'BankBazaar',
@@ -216,59 +299,7 @@ export const SECONDARY_SOURCES = {
     url: 'https://ratescan.in/bank/central/fixed-deposit-interest-rates/',
     label: 'RateScan.in',
     parse($) {
-      const slabs = [];
-      const nonCallableByDays = new Map();
-      const t0 = $('table').eq(0);
-      let effectiveDate = null;
-
-      const rows = t0.find('tr').toArray();
-      // Pass 1: collect non-callable rates keyed by exact tenure string
-      for (const tr of rows) {
-        const tds = $(tr).find('td');
-        if (tds.length < 4) continue;
-        const isNc = tds.eq(0).find('.dep-nc').length > 0;
-        if (!isNc) continue;
-        const tenureRaw = cleanText(tds.eq(0).find('.tnr').text());
-        const gNc = parseRate(tds.eq(1).text());
-        if (tenureRaw && gNc !== null) {
-          nonCallableByDays.set(tenureRaw.toLowerCase(), gNc);
-        }
-      }
-
-      // Pass 2: collect retail callable slabs (< ₹3 crore or Any amount)
-      for (const tr of rows) {
-        const tds = $(tr).find('td');
-        if (tds.length < 5) continue;
-        const isNc = tds.eq(0).find('.dep-nc').length > 0;
-        if (isNc) continue;
-        const appliesTo = cleanText(tds.eq(3).text());
-        if (!/(below\s*₹?\s*3\s*crore|any\s+amount)/i.test(appliesTo)) continue;
-
-        const tenureRaw = cleanText(tds.eq(0).find('.tnr').text());
-        const schemeName = cleanText(tds.eq(0).find('.bank-short').text());
-        const g = parseRate(tds.eq(1).text());
-        const s = parseRate(tds.eq(2).text());
-        if (!tenureRaw || g === null) continue;
-
-        const effText = cleanText(tds.eq(4).text());
-        const dateMatch = effText.match(/(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4})/);
-        if (dateMatch && (!effectiveDate || /2026/.test(dateMatch[1]))) {
-          if (schemeName && /444|333/.test(schemeName)) effectiveDate = dateMatch[1];
-          else if (!effectiveDate) effectiveDate = dateMatch[1];
-        }
-
-        const label = schemeName ? `${schemeName} (${tenureRaw})` : tenureRaw;
-        const isSpecial = /(333|444|555|green)/i.test(label);
-        const ncRate = nonCallableByDays.get(tenureRaw.toLowerCase()) ?? null;
-        const sl = makeSlab(label, g, s ?? +(g + 0.5).toFixed(2), {
-          isSpecial,
-          nonCallableRate: ncRate,
-          days: parseTenureDays(tenureRaw),
-        });
-        if (sl) slabs.push(sl);
-      }
-
-      return { slabs, effectiveDate, parserName: 'ratescan-centralbank-v1' };
+      return parseRateScanBankTable($, { parserName: 'ratescan-centralbank-v1' });
     },
   },
 };

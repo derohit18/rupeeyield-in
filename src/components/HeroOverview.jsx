@@ -72,8 +72,8 @@ export default function HeroOverview({
               <span>
                 {isStatic
                   ? t.brandSub === 'বাংলা'
-                    ? 'প্রতিদিন অটো-আপডেট (GitHub Actions)'
-                    : 'Auto-updated daily (GitHub Actions)'
+                    ? 'প্রতিদিন অটো-আপডেট'
+                    : 'Auto-updated daily'
                   : isScraping
                     ? t.hero.autoSyncing
                     : t.hero.autoSynced}

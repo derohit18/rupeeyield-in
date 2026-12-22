@@ -1,0 +1,5938 @@
+{
+  "schemaVersion": "2.0",
+  "engine": "RupeeYield Deterministic Cheerio Scraper (0% AI)",
+  "lastUpdatedAt": "2026-12-22T17:41:57.744Z",
+  "lastRunDurationMs": 5636,
+  "summary": {
+    "totalInstitutions": 32,
+    "liveOfficialCount": 21,
+    "liveSecondaryCount": 11,
+    "liveCount": 32,
+    "fallbackCount": 0,
+    "totalSlabs": 401,
+    "totalSpecials": 61,
+    "peaks": {
+      "overallGeneral": {
+        "id": "suryoday",
+        "name": "Suryoday Small Finance Bank",
+        "shortName": "Suryoday SFB",
+        "category": "SFB",
+        "rate": 8.25,
+        "tenureLabel": "Peak Domestic FD (Live Headline)",
+        "isLive": true
+      },
+      "overallSenior": {
+        "id": "equitas",
+        "name": "Equitas Small Finance Bank",
+        "shortName": "Equitas SFB",
+        "category": "SFB",
+        "rate": 8.75,
+        "tenureLabel": "3 years 1 day (36 months 1 day) (Maxima FD Only)",
+        "isLive": true
+      },
+      "psu": {
+        "id": "psb",
+        "name": "Punjab & Sind Bank",
+        "shortName": "P&SB",
+        "category": "PSU",
+        "rate": 7.15,
+        "tenureLabel": "400 Days (Non-Callable*)",
+        "isLive": true
+      },
+      "psuSenior": {
+        "id": "psb",
+        "name": "Punjab & Sind Bank",
+        "shortName": "P&SB",
+        "category": "PSU",
+        "rate": 7.65,
+        "tenureLabel": "400 Days (Non-Callable*)",
+        "isLive": true
+      },
+      "private": {
+        "id": "idfc",
+        "name": "IDFC FIRST Bank",
+        "shortName": "IDFC FIRST",
+        "category": "Private",
+        "rate": 7.5,
+        "tenureLabel": "500 days – 2 years",
+        "isLive": true
+      },
+      "privateSenior": {
+        "id": "bandhan",
+        "name": "Bandhan Bank",
+        "shortName": "Bandhan",
+        "category": "Private",
+        "rate": 7.95,
+        "tenureLabel": "2 years to less than 3 years",
+        "isLive": true
+      },
+      "sfb": {
+        "id": "suryoday",
+        "name": "Suryoday Small Finance Bank",
+        "shortName": "Suryoday SFB",
+        "category": "SFB",
+        "rate": 8.25,
+        "tenureLabel": "Peak Domestic FD (Live Headline)",
+        "isLive": true
+      },
+      "sfbSenior": {
+        "id": "equitas",
+        "name": "Equitas Small Finance Bank",
+        "shortName": "Equitas SFB",
+        "category": "SFB",
+        "rate": 8.75,
+        "tenureLabel": "3 years 1 day (36 months 1 day) (Maxima FD Only)",
+        "isLive": true
+      },
+      "nbfc": {
+        "id": "shriram",
+        "name": "Shriram Finance",
+        "shortName": "Shriram Fin",
+        "category": "NBFC",
+        "rate": 8.25,
+        "tenureLabel": "3 years",
+        "isLive": true
+      },
+      "nbfcSenior": {
+        "id": "shriram",
+        "name": "Shriram Finance",
+        "shortName": "Shriram Fin",
+        "category": "NBFC",
+        "rate": 8.75,
+        "tenureLabel": "3 years",
+        "isLive": true
+      },
+      "govt": {
+        "id": "indiapost",
+        "name": "India Post (Small Savings)",
+        "shortName": "Post Office",
+        "category": "Govt",
+        "rate": 8.2,
+        "tenureLabel": "Senior Citizen Savings Scheme (SCSS) (5 Years)",
+        "isLive": true
+      }
+    }
+  },
+  "recentChanges": [
+    {
+      "id": "union",
+      "name": "Union Bank of India",
+      "category": "PSU",
+      "previousPeak": 6.95,
+      "currentPeak": 6.6,
+      "deltaBps": -35,
+      "detectedAt": "2026-12-22T10:48:57.756Z"
+    },
+    {
+      "id": "indianbank",
+      "name": "Indian Bank",
+      "category": "PSU",
+      "previousPeak": 7,
+      "currentPeak": 6.6,
+      "deltaBps": -40,
+      "detectedAt": "2026-12-22T10:48:57.756Z"
+    },
+    {
+      "id": "boi",
+      "name": "Bank of India",
+      "category": "PSU",
+      "previousPeak": 7,
+      "currentPeak": 6.85,
+      "deltaBps": -15,
+      "detectedAt": "2026-12-22T10:48:57.756Z"
+    },
+    {
+      "id": "canara",
+      "name": "Canara Bank",
+      "category": "PSU",
+      "previousPeak": 6.8,
+      "currentPeak": 6.6,
+      "deltaBps": -20,
+      "detectedAt": "2026-12-22T10:48:57.756Z"
+    },
+    {
+      "id": "iob",
+      "name": "Indian Overseas Bank",
+      "category": "PSU",
+      "previousPeak": 6.9,
+      "currentPeak": 6.6,
+      "deltaBps": -30,
+      "detectedAt": "2026-12-22T10:48:57.756Z"
+    },
+    {
+      "id": "kotak",
+      "name": "Kotak Mahindra Bank",
+      "category": "Private",
+      "previousPeak": 6.8,
+      "currentPeak": 7,
+      "deltaBps": 20,
+      "detectedAt": "2026-12-22T10:48:57.756Z"
+    },
+    {
+      "id": "au",
+      "name": "AU Small Finance Bank",
+      "category": "SFB",
+      "previousPeak": 7.25,
+      "currentPeak": 7.4,
+      "deltaBps": 15,
+      "detectedAt": "2026-12-22T10:48:57.756Z"
+    },
+    {
+      "id": "indiapost",
+      "name": "India Post (Small Savings)",
+      "category": "Govt",
+      "previousPeak": 7.7,
+      "currentPeak": 8.2,
+      "deltaBps": 50,
+      "detectedAt": "2026-12-22T10:48:57.756Z"
+    }
+  ],
+  "institutions": [
+    {
+      "id": "sbi",
+      "name": "State Bank of India",
+      "shortName": "SBI",
+      "category": "PSU",
+      "officialUrl": "https://sbi.bank.in/web/interest-rates/deposit-rates/retail-domestic-term-deposits",
+      "safetyLabel": "DICGC ₹5L • D-SIB",
+      "dicgcInsured": true,
+      "creditRating": "Sovereign Backed PSU",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Same rate as Retail Domestic Term Deposits (12–120 months)",
+      "savingsRate": {
+        "baseRate": 2.5,
+        "maxRate": 2.5,
+        "notes": "Across all savings balances (w.e.f. 15.06.2025)"
+      },
+      "prematurePenalty": "0.50% up to ₹5L; 1.00% above ₹5L (≥7 days)",
+      "seniorBonus": "+0.50% p.a. (60+); +1.00% for 5–10Y under SBI WeCare",
+      "specialOfferings": [
+        {
+          "name": "SBI WeCare Senior Deposit",
+          "tenure": "5–10 Years",
+          "generalRate": null,
+          "seniorRate": 7.05,
+          "superSeniorRate": 7.15,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Extra 50 bps over standard senior premium on 5Y+ deposits"
+        },
+        {
+          "name": "SBI Non-Callable Retail Deposit",
+          "tenure": "1Y / 2Y",
+          "generalRate": 6.85,
+          "seniorRate": 7.35,
+          "minAmount": "₹1.00 Cr+",
+          "callable": false,
+          "highlights": "0.15%–0.20% extra above card rate; no premature withdrawal"
+        },
+        {
+          "name": "SBI Tax Saving Scheme (80C)",
+          "tenure": "5 Years",
+          "generalRate": 6.05,
+          "seniorRate": 7.05,
+          "minAmount": "₹1,000",
+          "callable": false,
+          "highlights": "5-year lock-in eligible for deduction up to ₹1.5L (Old Regime)"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 days to 45 days",
+          "minDays": 7,
+          "maxDays": 45,
+          "generalRate": 3.05,
+          "seniorRate": 3.55,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46 days to 90 days",
+          "minDays": 46,
+          "maxDays": 90,
+          "generalRate": 5,
+          "seniorRate": 5.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91 days to 179 days",
+          "minDays": 91,
+          "maxDays": 179,
+          "generalRate": 5.2,
+          "seniorRate": 5.7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "180 days to 210 days",
+          "minDays": 180,
+          "maxDays": 210,
+          "generalRate": 5.65,
+          "seniorRate": 6.15,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "211 days to less than 1 year",
+          "minDays": 211,
+          "maxDays": 365,
+          "generalRate": 5.9,
+          "seniorRate": 6.4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 Year to less than 2 years",
+          "minDays": 365,
+          "maxDays": 730,
+          "generalRate": 6.5,
+          "seniorRate": 7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2 years to less than 3 years",
+          "minDays": 730,
+          "maxDays": 1095,
+          "generalRate": 6.65,
+          "seniorRate": 7.15,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 years to less than 5 years",
+          "minDays": 1095,
+          "maxDays": 1825,
+          "generalRate": 6.3,
+          "seniorRate": 6.8,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "5 years and up to 10 years",
+          "minDays": 1825,
+          "maxDays": 3650,
+          "generalRate": 6.05,
+          "seniorRate": 7.05,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": "15.12.2026",
+      "scrapeMeta": {
+        "status": "live",
+        "method": "sbi-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:52.112Z",
+        "lastSuccessAt": "2026-12-22T17:41:52.112Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 2,
+        "rowsParsed": 9,
+        "durationMs": 699,
+        "bytes": 392825,
+        "sha256": "e86e1dc1ae987a89",
+        "note": "Parsed 9 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "bob",
+      "name": "Bank of Baroda",
+      "shortName": "BoB",
+      "category": "PSU",
+      "officialUrl": "https://bankofbaroda.bank.in/interest-rate-and-service-charges/deposits-interest-rates/fixed-deposits-callable-and-non-callable-upto-ten-crores",
+      "safetyLabel": "DICGC ₹5L • PSU",
+      "dicgcInsured": true,
+      "creditRating": "PSU Tier-1",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Matches domestic FD card rates across 6–120 months",
+      "savingsRate": {
+        "baseRate": 2.75,
+        "maxRate": 2.75,
+        "notes": "Domestic savings balance"
+      },
+      "prematurePenalty": "Nil up to ₹5L (>12m); 1.00% otherwise",
+      "seniorBonus": "+0.50% (60+); +0.60% Super Senior (80+) on >1Y to 5Y",
+      "specialOfferings": [
+        {
+          "name": "bob Golden Goal Deposit",
+          "tenure": "555 Days",
+          "generalRate": 6.95,
+          "seniorRate": 7.45,
+          "superSeniorRate": 7.55,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Highest retail special slab at Bank of Baroda"
+        },
+        {
+          "name": "bob Square Drive Deposit",
+          "tenure": "444 Days",
+          "generalRate": 6.6,
+          "seniorRate": 7.1,
+          "superSeniorRate": 7.2,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Special medium-term callable deposit with senior boost"
+        },
+        {
+          "name": "Baroda Tax Savings Term Deposit",
+          "tenure": "5 Years",
+          "generalRate": 6.3,
+          "seniorRate": 6.9,
+          "superSeniorRate": 7,
+          "minAmount": "₹100",
+          "callable": false,
+          "highlights": "Eligible under Section 80C (Old Tax Regime)"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 days to 14 days",
+          "minDays": 7,
+          "maxDays": 14,
+          "generalRate": 3.5,
+          "seniorRate": 4,
+          "superSeniorRate": 4,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "15 days to 45 days",
+          "minDays": 15,
+          "maxDays": 45,
+          "generalRate": 3.5,
+          "seniorRate": 4,
+          "superSeniorRate": 4,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46 days to 90 days",
+          "minDays": 46,
+          "maxDays": 90,
+          "generalRate": 5,
+          "seniorRate": 5.5,
+          "superSeniorRate": 5.5,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91 days to 180 days",
+          "minDays": 91,
+          "maxDays": 180,
+          "generalRate": 5,
+          "seniorRate": 5.5,
+          "superSeniorRate": 5.5,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "181 days to 210 days",
+          "minDays": 181,
+          "maxDays": 210,
+          "generalRate": 5.5,
+          "seniorRate": 6,
+          "superSeniorRate": 6,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "211 days to 270 days",
+          "minDays": 211,
+          "maxDays": 270,
+          "generalRate": 5.75,
+          "seniorRate": 6.25,
+          "superSeniorRate": 6.25,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "271 days & above and less than 1 year",
+          "minDays": 636,
+          "maxDays": 636,
+          "generalRate": 6,
+          "seniorRate": 6.5,
+          "superSeniorRate": 6.5,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 year",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": 6.75,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 1 year to 2 year (except 555 Days)",
+          "minDays": 365,
+          "maxDays": 730,
+          "generalRate": 6.6,
+          "seniorRate": 7.1,
+          "superSeniorRate": 7.2,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "Above 2 Years and upto 3 Years",
+          "minDays": 730,
+          "maxDays": 1095,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": 6.85,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 3 Years and upto 5 Years",
+          "minDays": 1095,
+          "maxDays": 1825,
+          "generalRate": 6.3,
+          "seniorRate": 6.9,
+          "superSeniorRate": 7,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 5 Years and upto 10 Years",
+          "minDays": 1825,
+          "maxDays": 3650,
+          "generalRate": 6,
+          "seniorRate": 7,
+          "superSeniorRate": 7,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 10 years (MACAD only)",
+          "minDays": 3651,
+          "maxDays": 3650,
+          "generalRate": 5.5,
+          "seniorRate": 6,
+          "superSeniorRate": 6,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "bob Square Drive Deposit Scheme (444 Days)",
+          "minDays": 444,
+          "maxDays": 444,
+          "generalRate": 6.6,
+          "seniorRate": 7.1,
+          "superSeniorRate": 7.2,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "bob Golden Goal deposit Scheme (555 Days)",
+          "minDays": 555,
+          "maxDays": 555,
+          "generalRate": 6.95,
+          "seniorRate": 7.45,
+          "superSeniorRate": 7.55,
+          "nonCallableRate": null,
+          "isSpecial": true
+        }
+      ],
+      "effectiveDate": "05.05.2025",
+      "scrapeMeta": {
+        "status": "live",
+        "method": "bob-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:52.115Z",
+        "lastSuccessAt": "2026-12-22T17:41:52.115Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 6,
+        "rowsParsed": 15,
+        "durationMs": 603,
+        "bytes": 495574,
+        "sha256": "13f203b44cb76b87",
+        "note": "Parsed 15 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "pnb",
+      "name": "Punjab National Bank",
+      "shortName": "PNB",
+      "category": "PSU",
+      "officialUrl": "https://pnb.bank.in/Interest-Rates-Deposit.html",
+      "safetyLabel": "DICGC ₹5L • PSU",
+      "dicgcInsured": true,
+      "creditRating": "PSU Tier-1",
+      "minFdAmount": "₹100",
+      "rdNote": "Same rate as domestic FD slabs (6–120 months)",
+      "savingsRate": {
+        "baseRate": 2.5,
+        "maxRate": 3.6,
+        "notes": "2.50% up to ₹100 Cr; tiered above ₹100 Cr"
+      },
+      "prematurePenalty": "1.00% on premature withdrawal",
+      "seniorBonus": "+0.50% (60–79 yrs); +0.60% Super Senior (80+)",
+      "specialOfferings": [
+        {
+          "name": "PNB 680 Days Special FD",
+          "tenure": "680 Days",
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "superSeniorRate": 7.6,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Flagship highest-yield retail tenor (w.e.f. 18.12.2026)"
+        },
+        {
+          "name": "PNB 444 Days Special FD",
+          "tenure": "444 Days",
+          "generalRate": 6.85,
+          "seniorRate": 7.35,
+          "superSeniorRate": 7.45,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Popular 14.5-month special bucket (w.e.f. 18.12.2026)"
+        },
+        {
+          "name": "PNB Tax Saver FD",
+          "tenure": "5 Years",
+          "generalRate": 6.1,
+          "seniorRate": 6.6,
+          "minAmount": "₹100",
+          "callable": false,
+          "highlights": "5-year tax-saving term deposit under Sec 80C"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 to 14 Days",
+          "minDays": 7,
+          "maxDays": 14,
+          "generalRate": 3,
+          "seniorRate": 3.5,
+          "superSeniorRate": 3.6,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "15 to 45 Days",
+          "minDays": 15,
+          "maxDays": 45,
+          "generalRate": 3,
+          "seniorRate": 3.5,
+          "superSeniorRate": 3.6,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46 to 90 Days",
+          "minDays": 46,
+          "maxDays": 90,
+          "generalRate": 5.5,
+          "seniorRate": 6,
+          "superSeniorRate": 6.1,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91 to 179 Days",
+          "minDays": 91,
+          "maxDays": 179,
+          "generalRate": 5.75,
+          "seniorRate": 6.25,
+          "superSeniorRate": 6.35,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "180 to 270 Days",
+          "minDays": 180,
+          "maxDays": 270,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": 6.85,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "271 Days to 302 Days",
+          "minDays": 271,
+          "maxDays": 302,
+          "generalRate": 6.4,
+          "seniorRate": 6.9,
+          "superSeniorRate": 7,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "303 Days",
+          "minDays": 303,
+          "maxDays": 303,
+          "generalRate": 6.35,
+          "seniorRate": 6.85,
+          "superSeniorRate": 6.95,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "304 Days to <1 Year",
+          "minDays": 304,
+          "maxDays": 365,
+          "generalRate": 6.4,
+          "seniorRate": 6.9,
+          "superSeniorRate": 7,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 Year",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 6.5,
+          "seniorRate": 7,
+          "superSeniorRate": 7.1,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": ">1 Year to 443 Days",
+          "minDays": 365,
+          "maxDays": 443,
+          "generalRate": 6.3,
+          "seniorRate": 6.8,
+          "superSeniorRate": 6.9,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "444 Days",
+          "minDays": 444,
+          "maxDays": 444,
+          "generalRate": 6.85,
+          "seniorRate": 7.35,
+          "superSeniorRate": 7.45,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "445 Days to 679 Days",
+          "minDays": 445,
+          "maxDays": 679,
+          "generalRate": 6.3,
+          "seniorRate": 6.8,
+          "superSeniorRate": 6.9,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "680 Days",
+          "minDays": 680,
+          "maxDays": 680,
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "superSeniorRate": 7.6,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "681 Days to 2 years",
+          "minDays": 681,
+          "maxDays": 730,
+          "generalRate": 6.3,
+          "seniorRate": 6.8,
+          "superSeniorRate": 6.9,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": ">2 to 3 Years",
+          "minDays": 730,
+          "maxDays": 1095,
+          "generalRate": 6.3,
+          "seniorRate": 6.8,
+          "superSeniorRate": 6.9,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": ">3 Years to 1203 Days",
+          "minDays": 1095,
+          "maxDays": 1203,
+          "generalRate": 6.35,
+          "seniorRate": 6.85,
+          "superSeniorRate": 6.95,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1204 Days",
+          "minDays": 1204,
+          "maxDays": 1204,
+          "generalRate": 6.3,
+          "seniorRate": 6.8,
+          "superSeniorRate": 6.9,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "1205 Days to 5 Years",
+          "minDays": 1205,
+          "maxDays": 1825,
+          "generalRate": 6.35,
+          "seniorRate": 6.85,
+          "superSeniorRate": 6.95,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": ">5 Years to 10 Years",
+          "minDays": 1825,
+          "maxDays": 3650,
+          "generalRate": 6,
+          "seniorRate": 6.6,
+          "superSeniorRate": 6.6,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": "18.12.2026",
+      "scrapeMeta": {
+        "status": "live",
+        "method": "pnb-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:52.116Z",
+        "lastSuccessAt": "2026-12-22T17:41:52.116Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 24,
+        "rowsParsed": 19,
+        "durationMs": 788,
+        "bytes": 438237,
+        "sha256": "d65affc95ea2809b",
+        "note": "Parsed 19 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "bom",
+      "name": "Bank of Maharashtra",
+      "shortName": "BoM",
+      "category": "PSU",
+      "officialUrl": "https://bankofmaharashtra.bank.in/domestic-term-deposits",
+      "safetyLabel": "DICGC ₹5L • PSU",
+      "dicgcInsured": true,
+      "creditRating": "PSU",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Follows domestic term deposit card rates",
+      "savingsRate": {
+        "baseRate": 2.75,
+        "maxRate": 2.75,
+        "notes": "Standard savings deposit"
+      },
+      "prematurePenalty": "Nil up to 1Y for ₹25k; 1.00% otherwise",
+      "seniorBonus": "+0.50% (60–79); +0.75% Super Senior (80+) on 400D special",
+      "specialOfferings": [
+        {
+          "name": "BoM 400 Days Special Retail TD",
+          "tenure": "400 Days",
+          "generalRate": 6.85,
+          "seniorRate": 7.35,
+          "superSeniorRate": 7.6,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Best-in-bank retail offer with +75 bps for Super Seniors"
+        },
+        {
+          "name": "BoM 1777 Days Green Deposit",
+          "tenure": "1777 Days",
+          "generalRate": 6.05,
+          "seniorRate": 6.55,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "RBI-aligned green deposit funding sustainable projects"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "400 Days Special Retail TD",
+          "minDays": 400,
+          "maxDays": 400,
+          "generalRate": 6.85,
+          "seniorRate": 7.35,
+          "superSeniorRate": 7.6,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "1777 days (Green Deposit)",
+          "minDays": 1777,
+          "maxDays": 1777,
+          "generalRate": 6.05,
+          "seniorRate": 6.55,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "7- 30 days",
+          "minDays": 7,
+          "maxDays": 30,
+          "generalRate": 2.6,
+          "seniorRate": 3.1,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "31-45 days",
+          "minDays": 31,
+          "maxDays": 45,
+          "generalRate": 2.75,
+          "seniorRate": 3.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46-90 days",
+          "minDays": 46,
+          "maxDays": 90,
+          "generalRate": 3.75,
+          "seniorRate": 4.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91-119 days",
+          "minDays": 91,
+          "maxDays": 119,
+          "generalRate": 4,
+          "seniorRate": 4.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "120-180 days",
+          "minDays": 120,
+          "maxDays": 180,
+          "generalRate": 4.75,
+          "seniorRate": 5.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "181 - 270 days",
+          "minDays": 181,
+          "maxDays": 270,
+          "generalRate": 5.5,
+          "seniorRate": 6,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "271 - 364 days",
+          "minDays": 271,
+          "maxDays": 364,
+          "generalRate": 5.75,
+          "seniorRate": 6.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "365 days/ One Year",
+          "minDays": 730,
+          "maxDays": 730,
+          "generalRate": 6.4,
+          "seniorRate": 6.9,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 1 year to 2 years",
+          "minDays": 365,
+          "maxDays": 730,
+          "generalRate": 6.35,
+          "seniorRate": 6.85,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 2 years to 3 years",
+          "minDays": 730,
+          "maxDays": 1095,
+          "generalRate": 6.35,
+          "seniorRate": 6.85,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 3 years to 5 years",
+          "minDays": 1095,
+          "maxDays": 1825,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 5 years",
+          "minDays": 1826,
+          "maxDays": 3650,
+          "generalRate": 6.15,
+          "seniorRate": 6.65,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": "05.12.2026",
+      "scrapeMeta": {
+        "status": "live",
+        "method": "bom-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:52.117Z",
+        "lastSuccessAt": "2026-12-22T17:41:52.117Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 5,
+        "rowsParsed": 14,
+        "durationMs": 986,
+        "bytes": 166918,
+        "sha256": "01a6d35717cb3637",
+        "note": "Parsed 14 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "psb",
+      "name": "Punjab & Sind Bank",
+      "shortName": "P&SB",
+      "category": "PSU",
+      "officialUrl": "https://punjabandsind.bank.in/content/interestdom",
+      "safetyLabel": "DICGC ₹5L • PSU",
+      "dicgcInsured": true,
+      "creditRating": "PSU",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Aligns with standard domestic FD slabs",
+      "savingsRate": {
+        "baseRate": 2.8,
+        "maxRate": 2.8,
+        "notes": "Domestic savings balance"
+      },
+      "prematurePenalty": "0.50%–1.00% as per tenure",
+      "seniorBonus": "+0.50% (60+); +0.15% extra on select Super Senior slabs",
+      "specialOfferings": [
+        {
+          "name": "PSB Special Tenure FD",
+          "tenure": "444 Days",
+          "generalRate": 6.6,
+          "seniorRate": 7.1,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Higher special bucket above standard 1Y–2Y card rates"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7–14 Days",
+          "minDays": 7,
+          "maxDays": 14,
+          "generalRate": 2.85,
+          "seniorRate": 3.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "15–30 Days",
+          "minDays": 15,
+          "maxDays": 30,
+          "generalRate": 2.85,
+          "seniorRate": 3.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "31–45 Days",
+          "minDays": 31,
+          "maxDays": 45,
+          "generalRate": 2.85,
+          "seniorRate": 3.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46–90 Days",
+          "minDays": 46,
+          "maxDays": 90,
+          "generalRate": 3.35,
+          "seniorRate": 3.85,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91–120 Days",
+          "minDays": 91,
+          "maxDays": 120,
+          "generalRate": 3.35,
+          "seniorRate": 3.85,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "121–150 Days",
+          "minDays": 121,
+          "maxDays": 150,
+          "generalRate": 3.35,
+          "seniorRate": 3.85,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "151–179 Days",
+          "minDays": 151,
+          "maxDays": 179,
+          "generalRate": 4.85,
+          "seniorRate": 5.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "180–364 Days",
+          "minDays": 180,
+          "maxDays": 364,
+          "generalRate": 4.85,
+          "seniorRate": 5.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 Year",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 5.85,
+          "seniorRate": 6.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "366 Days (Callable)",
+          "minDays": 366,
+          "maxDays": 366,
+          "generalRate": 6.35,
+          "seniorRate": 6.85,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "366 Days (Non-Callable*)",
+          "minDays": 366,
+          "maxDays": 366,
+          "generalRate": 6.4,
+          "seniorRate": 6.9,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "367 Days to 399 Days",
+          "minDays": 367,
+          "maxDays": 399,
+          "generalRate": 5.6,
+          "seniorRate": 6.1,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "400 Days Callable",
+          "minDays": 400,
+          "maxDays": 400,
+          "generalRate": 7.1,
+          "seniorRate": 7.6,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "400 Days (Non-Callable*)",
+          "minDays": 400,
+          "maxDays": 400,
+          "generalRate": 7.15,
+          "seniorRate": 7.65,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "401 Days-499Days",
+          "minDays": 401,
+          "maxDays": 499,
+          "generalRate": 5.85,
+          "seniorRate": 6.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "500 Days Callable",
+          "minDays": 500,
+          "maxDays": 500,
+          "generalRate": 6.9,
+          "seniorRate": 7.4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "500 Days (Non-Callable*)",
+          "minDays": 500,
+          "maxDays": 500,
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "501 Days to 665 days",
+          "minDays": 501,
+          "maxDays": 665,
+          "generalRate": 5.85,
+          "seniorRate": 6.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "666 Days Callable",
+          "minDays": 666,
+          "maxDays": 666,
+          "generalRate": 6.85,
+          "seniorRate": 7.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "666 Days (Non-Callable*)",
+          "minDays": 666,
+          "maxDays": 666,
+          "generalRate": 6.95,
+          "seniorRate": 7.45,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "667 Days to <=22 Month",
+          "minDays": 667,
+          "maxDays": 670,
+          "generalRate": 5.85,
+          "seniorRate": 6.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": ">22 Month < 2 year",
+          "minDays": 670,
+          "maxDays": 730,
+          "generalRate": 5.85,
+          "seniorRate": 6.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2Years-<3Years",
+          "minDays": 730,
+          "maxDays": 1095,
+          "generalRate": 5.95,
+          "seniorRate": 6.45,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3Y-<=44Month",
+          "minDays": 91,
+          "maxDays": 1339,
+          "generalRate": 5.85,
+          "seniorRate": 6.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": ">44Month<5Y",
+          "minDays": 1339,
+          "maxDays": 1339,
+          "generalRate": 5.85,
+          "seniorRate": 6.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "5Y",
+          "minDays": 5,
+          "maxDays": 5,
+          "generalRate": 5.95,
+          "seniorRate": 6.45,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": ">5Y-<=66Month",
+          "minDays": 152,
+          "maxDays": 2009,
+          "generalRate": 5.85,
+          "seniorRate": 6.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": ">66Month-10Y",
+          "minDays": 2009,
+          "maxDays": 2009,
+          "generalRate": 5.85,
+          "seniorRate": 6.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "22 Month",
+          "minDays": 670,
+          "maxDays": 670,
+          "generalRate": 5.95,
+          "seniorRate": 6.45,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "44 Month",
+          "minDays": 1339,
+          "maxDays": 1339,
+          "generalRate": 5.95,
+          "seniorRate": 6.45,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "66 Month",
+          "minDays": 2009,
+          "maxDays": 2009,
+          "generalRate": 5.95,
+          "seniorRate": 6.45,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": "16.02.2026",
+      "scrapeMeta": {
+        "status": "live",
+        "method": "psb-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:52.118Z",
+        "lastSuccessAt": "2026-12-22T17:41:52.118Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 2,
+        "rowsParsed": 31,
+        "durationMs": 2497,
+        "bytes": 255500,
+        "sha256": "be522a0230eaa4cc",
+        "note": "Parsed 31 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "union",
+      "name": "Union Bank of India",
+      "shortName": "Union",
+      "category": "PSU",
+      "officialUrl": "https://www.unionbankofindia.bank.in/en/details/rate-of-interest",
+      "safetyLabel": "DICGC ₹5L • PSU",
+      "dicgcInsured": true,
+      "creditRating": "PSU Tier-1",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Aligns with domestic retail FD slabs (6–120 months)",
+      "savingsRate": {
+        "baseRate": 2.75,
+        "maxRate": 2.9,
+        "notes": "Tiered by daily balance"
+      },
+      "prematurePenalty": "1.00% on premature closure",
+      "seniorBonus": "+0.50% (60+); +0.75% Super Senior (80+)",
+      "specialOfferings": [
+        {
+          "name": "Union 555 Days Special Deposit",
+          "tenure": "555 Days",
+          "generalRate": 6.95,
+          "seniorRate": 7.45,
+          "superSeniorRate": 7.7,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "7.05% p.a. non-callable option available"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 to 45 days",
+          "minDays": 7,
+          "maxDays": 45,
+          "generalRate": 3.4,
+          "seniorRate": 3.9,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46 to 90 days",
+          "minDays": 46,
+          "maxDays": 90,
+          "generalRate": 4.4,
+          "seniorRate": 4.9,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91 to 120 days",
+          "minDays": 91,
+          "maxDays": 120,
+          "generalRate": 4.7,
+          "seniorRate": 5.2,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "121 to 180 days",
+          "minDays": 121,
+          "maxDays": 180,
+          "generalRate": 4.9,
+          "seniorRate": 5.4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "181 to less than one year",
+          "minDays": 181,
+          "maxDays": 365,
+          "generalRate": 6.15,
+          "seniorRate": 6.65,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 year",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 6.4,
+          "seniorRate": 6.9,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "> 1 year to 996 days",
+          "minDays": 365,
+          "maxDays": 996,
+          "generalRate": 6.5,
+          "seniorRate": 7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "997 days",
+          "minDays": 997,
+          "maxDays": 997,
+          "generalRate": 6.3,
+          "seniorRate": 6.8,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "> 998 days to less than 3 years",
+          "minDays": 998,
+          "maxDays": 1095,
+          "generalRate": 6.5,
+          "seniorRate": 7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Three years",
+          "minDays": 1095,
+          "maxDays": 1095,
+          "generalRate": 6.6,
+          "seniorRate": 7.1,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "More than three years to 10 years",
+          "minDays": 1095,
+          "maxDays": 3650,
+          "generalRate": 6.4,
+          "seniorRate": 6.9,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live-secondary",
+        "method": "bankbazaar-union-v1",
+        "sourceLabel": "BankBazaar",
+        "sourceUrl": "https://www.bankbazaar.com/fixed-deposit/union-bank-fixed-deposit-rate.html",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:52.119Z",
+        "lastSuccessAt": "2026-12-22T17:41:52.119Z",
+        "officialHttpStatus": null,
+        "sourceHttpStatus": 200,
+        "tablesFound": 4,
+        "rowsParsed": 11,
+        "durationMs": 479,
+        "bytes": 222323,
+        "sha256": "9e1fdb64b707e386",
+        "note": "Official site unavailable (fetch failed) — live parsed 11 slabs from BankBazaar"
+      }
+    },
+    {
+      "id": "indianbank",
+      "name": "Indian Bank",
+      "shortName": "Indian Bank",
+      "category": "PSU",
+      "officialUrl": "https://indianbank.bank.in/en/deposit-rates",
+      "safetyLabel": "DICGC ₹5L • PSU",
+      "dicgcInsured": true,
+      "creditRating": "PSU Tier-1",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Same rate as standard FD card rates",
+      "savingsRate": {
+        "baseRate": 2.5,
+        "maxRate": 2.6,
+        "notes": "2.50% up to ₹10L; 2.60% up to ₹200 Cr"
+      },
+      "prematurePenalty": "Nil up to ₹5L (>6m); 1.00% otherwise",
+      "seniorBonus": "+0.50% (60–79); +0.75% Super Senior (80+)",
+      "specialOfferings": [
+        {
+          "name": "IND Secure 2.0 (444 Days)",
+          "tenure": "444 Days",
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "superSeniorRate": 7.75,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Non-callable version pays 7.05% general / 7.80% Super Senior"
+        },
+        {
+          "name": "IND Green Deposit (500 Days)",
+          "tenure": "500 Days",
+          "generalRate": 6.4,
+          "seniorRate": 6.9,
+          "superSeniorRate": 7.15,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Green financing fixed deposit scheme"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 to 14 days",
+          "minDays": 7,
+          "maxDays": 14,
+          "generalRate": 2.8,
+          "seniorRate": 3.3,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "15 to 29 days",
+          "minDays": 15,
+          "maxDays": 29,
+          "generalRate": 2.8,
+          "seniorRate": 3.3,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "30 to 45 days",
+          "minDays": 30,
+          "maxDays": 45,
+          "generalRate": 3,
+          "seniorRate": 3.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46 to 90 days",
+          "minDays": 46,
+          "maxDays": 90,
+          "generalRate": 3.25,
+          "seniorRate": 3.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91 to 120 days",
+          "minDays": 91,
+          "maxDays": 120,
+          "generalRate": 3.5,
+          "seniorRate": 4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "121 to 180 days",
+          "minDays": 121,
+          "maxDays": 180,
+          "generalRate": 3.85,
+          "seniorRate": 4.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "181 days to less than 9 months",
+          "minDays": 181,
+          "maxDays": 274,
+          "generalRate": 4.5,
+          "seniorRate": 5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "9 months to less than 1 year",
+          "minDays": 274,
+          "maxDays": 365,
+          "generalRate": 4.75,
+          "seniorRate": 5.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 year",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 6.1,
+          "seniorRate": 6.6,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 1 year to less than 2 years (Except 444 and 555 days)",
+          "minDays": 365,
+          "maxDays": 730,
+          "generalRate": 6.2,
+          "seniorRate": 6.7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "444 days (Ind Secure Product)",
+          "minDays": 444,
+          "maxDays": 444,
+          "generalRate": 6.6,
+          "seniorRate": 7.1,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "555 days (Ind Green Product)",
+          "minDays": 555,
+          "maxDays": 555,
+          "generalRate": 6.4,
+          "seniorRate": 6.9,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "2 years to less than 3 years",
+          "minDays": 730,
+          "maxDays": 1095,
+          "generalRate": 6.15,
+          "seniorRate": 6.65,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 years to less than 5 years",
+          "minDays": 1095,
+          "maxDays": 1825,
+          "generalRate": 6.05,
+          "seniorRate": 6.55,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "5 years",
+          "minDays": 1825,
+          "maxDays": 1825,
+          "generalRate": 6,
+          "seniorRate": 6.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 5 years",
+          "minDays": 1826,
+          "maxDays": 3650,
+          "generalRate": 6,
+          "seniorRate": 6.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live-secondary",
+        "method": "bankbazaar-indianbank-v1",
+        "sourceLabel": "BankBazaar",
+        "sourceUrl": "https://www.bankbazaar.com/fixed-deposit/indian-bank-fixed-deposit-rate.html",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:52.733Z",
+        "lastSuccessAt": "2026-12-22T17:41:52.733Z",
+        "officialHttpStatus": 200,
+        "sourceHttpStatus": 200,
+        "tablesFound": 5,
+        "rowsParsed": 16,
+        "durationMs": 420,
+        "bytes": 222477,
+        "sha256": "ce48e818c91f64de",
+        "note": "Official site unavailable (Official page is JS-rendered (SPA) — no static HTML rate tables in initial response) — live parsed 16 slabs from BankBazaar"
+      }
+    },
+    {
+      "id": "boi",
+      "name": "Bank of India",
+      "shortName": "BOI",
+      "category": "PSU",
+      "officialUrl": "https://bankofindia.bank.in/interest-rate/rupee-term-deposit-rate",
+      "safetyLabel": "DICGC ₹5L • PSU",
+      "dicgcInsured": true,
+      "creditRating": "PSU Tier-1",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Matches standard rupee term deposit card rates",
+      "savingsRate": {
+        "baseRate": 2.75,
+        "maxRate": 2.75,
+        "notes": "Domestic savings balance"
+      },
+      "prematurePenalty": "Nil up to ₹5L (≥12m); 1.00% otherwise",
+      "seniorBonus": "+0.50% (60–79); +0.65% Super Senior (80+)",
+      "specialOfferings": [
+        {
+          "name": "BOI Samriddhi Fixed Deposit",
+          "tenure": "700 Days",
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "superSeniorRate": 7.65,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "7.65% p.a. highest tier for Super Senior Citizens"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 days to 14 days",
+          "minDays": 7,
+          "maxDays": 14,
+          "generalRate": 3,
+          "seniorRate": 3,
+          "superSeniorRate": 3,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "15 days to 30 days",
+          "minDays": 15,
+          "maxDays": 30,
+          "generalRate": 3,
+          "seniorRate": 3,
+          "superSeniorRate": 3,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "31 days to 45 days",
+          "minDays": 31,
+          "maxDays": 45,
+          "generalRate": 3,
+          "seniorRate": 3,
+          "superSeniorRate": 3,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46 days to 90 days",
+          "minDays": 46,
+          "maxDays": 90,
+          "generalRate": 4.5,
+          "seniorRate": 4.5,
+          "superSeniorRate": 4.5,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91 days to 179 days",
+          "minDays": 91,
+          "maxDays": 179,
+          "generalRate": 4.25,
+          "seniorRate": 4.25,
+          "superSeniorRate": 4.25,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "180 days to 210 days",
+          "minDays": 180,
+          "maxDays": 210,
+          "generalRate": 5.5,
+          "seniorRate": 6,
+          "superSeniorRate": 6.15,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "211 days to 269 days",
+          "minDays": 211,
+          "maxDays": 269,
+          "generalRate": 5.5,
+          "seniorRate": 6,
+          "superSeniorRate": 6.15,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "270 days to less than 1 year",
+          "minDays": 270,
+          "maxDays": 365,
+          "generalRate": 5.5,
+          "seniorRate": 6,
+          "superSeniorRate": 6.15,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 year",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 6.6,
+          "seniorRate": 7.1,
+          "superSeniorRate": 7.25,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 1 year to less than 2 years (Except 500 days)",
+          "minDays": 365,
+          "maxDays": 730,
+          "generalRate": 6.7,
+          "seniorRate": 7.2,
+          "superSeniorRate": 7.35,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "500 days (BOI Akshay Fixed Deposit)",
+          "minDays": 500,
+          "maxDays": 500,
+          "generalRate": 6.85,
+          "seniorRate": 7.35,
+          "superSeniorRate": 7.5,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "2 years to less than 3 years",
+          "minDays": 730,
+          "maxDays": 1095,
+          "generalRate": 6.7,
+          "seniorRate": 7.2,
+          "superSeniorRate": 7.35,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 years",
+          "minDays": 1095,
+          "maxDays": 1095,
+          "generalRate": 6.7,
+          "seniorRate": 7.45,
+          "superSeniorRate": 7.6,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 years to less than 5 years",
+          "minDays": 1095,
+          "maxDays": 1825,
+          "generalRate": 6.25,
+          "seniorRate": 7,
+          "superSeniorRate": 7.15,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "5 years to less than 8 years",
+          "minDays": 1825,
+          "maxDays": 2920,
+          "generalRate": 6,
+          "seniorRate": 6.75,
+          "superSeniorRate": 6.9,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "8 years to 10 years",
+          "minDays": 2920,
+          "maxDays": 3650,
+          "generalRate": 6,
+          "seniorRate": 6.75,
+          "superSeniorRate": 6.9,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live-secondary",
+        "method": "paisabazaar-boi-v1",
+        "sourceLabel": "Paisabazaar",
+        "sourceUrl": "https://www.paisabazaar.com/fixed-deposit/bank-of-india-fd-rates/",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:52.817Z",
+        "lastSuccessAt": "2026-12-22T17:41:52.817Z",
+        "officialHttpStatus": 403,
+        "sourceHttpStatus": 200,
+        "tablesFound": 8,
+        "rowsParsed": 16,
+        "durationMs": 467,
+        "bytes": 721363,
+        "sha256": "77fa87a52ce24cfa",
+        "note": "Official site unavailable (Official server returned HTTP 403) — live parsed 16 slabs from Paisabazaar"
+      }
+    },
+    {
+      "id": "canara",
+      "name": "Canara Bank",
+      "shortName": "Canara",
+      "category": "PSU",
+      "officialUrl": "https://www.canarabank.bank.in/pages/deposit-interest-rates",
+      "safetyLabel": "DICGC ₹5L • PSU",
+      "dicgcInsured": true,
+      "creditRating": "PSU Tier-1",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Matches retail domestic FD slab rates (6–120 months)",
+      "savingsRate": {
+        "baseRate": 2.75,
+        "maxRate": 2.9,
+        "notes": "Tiered domestic savings account"
+      },
+      "prematurePenalty": "1.00% on premature withdrawal",
+      "seniorBonus": "+0.50% (60+) on tenures ≥ 180 days",
+      "specialOfferings": [
+        {
+          "name": "Canara 444 Days Special FD",
+          "tenure": "444 Days",
+          "generalRate": 6.8,
+          "seniorRate": 7.3,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Popular 444-day callable retail special scheme"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 Days to 45 Days",
+          "minDays": 7,
+          "maxDays": 45,
+          "generalRate": 3,
+          "seniorRate": 3,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46 Days to 90 Days",
+          "minDays": 46,
+          "maxDays": 90,
+          "generalRate": 4,
+          "seniorRate": 4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91 Days to 179 Days",
+          "minDays": 91,
+          "maxDays": 179,
+          "generalRate": 4.25,
+          "seniorRate": 4.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "180 Days to 269 Days",
+          "minDays": 180,
+          "maxDays": 269,
+          "generalRate": 5.25,
+          "seniorRate": 5.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "270 Days to less than 1 Year",
+          "minDays": 270,
+          "maxDays": 365,
+          "generalRate": 5.5,
+          "seniorRate": 6,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 Year and above to 1 year 3 months only",
+          "minDays": 365,
+          "maxDays": 456,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "444 Days",
+          "minDays": 444,
+          "maxDays": 444,
+          "generalRate": 6.5,
+          "seniorRate": 7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "555 Days",
+          "minDays": 555,
+          "maxDays": 555,
+          "generalRate": 6.6,
+          "seniorRate": 7.1,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "Above 1 Year 3 months to less than 2 Years",
+          "minDays": 456,
+          "maxDays": 730,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2 Years & above to less than 3 Years",
+          "minDays": 730,
+          "maxDays": 1095,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 Years & above to less than 5 Years",
+          "minDays": 1095,
+          "maxDays": 1825,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "5 Years & above to 10 Years",
+          "minDays": 1825,
+          "maxDays": 3650,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live-secondary",
+        "method": "bankbazaar-canara-v1",
+        "sourceLabel": "BankBazaar",
+        "sourceUrl": "https://www.bankbazaar.com/fixed-deposit/canara-bank-fixed-deposit-rate.html",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:52.916Z",
+        "lastSuccessAt": "2026-12-22T17:41:52.916Z",
+        "officialHttpStatus": 200,
+        "sourceHttpStatus": 200,
+        "tablesFound": 4,
+        "rowsParsed": 12,
+        "durationMs": 146,
+        "bytes": 223955,
+        "sha256": "1e478dd853457b26",
+        "note": "Official site unavailable (Official page is JS-rendered (SPA) — no static HTML rate tables in initial response) — live parsed 12 slabs from BankBazaar"
+      }
+    },
+    {
+      "id": "iob",
+      "name": "Indian Overseas Bank",
+      "shortName": "IOB",
+      "category": "PSU",
+      "officialUrl": "https://www.iob.bank.in/en/domestic-nro-nre-retail-term-deposit-rates",
+      "safetyLabel": "DICGC ₹5L • PSU",
+      "dicgcInsured": true,
+      "creditRating": "PSU",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Matches retail term deposit card rates",
+      "savingsRate": {
+        "baseRate": 2.75,
+        "maxRate": 2.75,
+        "notes": "Standard savings deposit"
+      },
+      "prematurePenalty": "Nil up to 1Y; 1.00% otherwise",
+      "seniorBonus": "+0.50% (60–79); +0.75% Super Senior (80+)",
+      "specialOfferings": [
+        {
+          "name": "IOB 444 Days Special Deposit",
+          "tenure": "444 Days",
+          "generalRate": 6.9,
+          "seniorRate": 7.4,
+          "superSeniorRate": 7.65,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Peak rate slab with Super Senior extra 25 bps"
+        },
+        {
+          "name": "IOB Tax Saver Deposit",
+          "tenure": "5 Years",
+          "generalRate": 6.1,
+          "seniorRate": 6.6,
+          "superSeniorRate": 6.85,
+          "minAmount": "₹1,000",
+          "callable": false,
+          "highlights": "Tax-saving 5-year lock-in deposit"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 days to 14 days",
+          "minDays": 7,
+          "maxDays": 14,
+          "generalRate": 3.5,
+          "seniorRate": 4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "15 days to 29 days",
+          "minDays": 15,
+          "maxDays": 29,
+          "generalRate": 3.5,
+          "seniorRate": 4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "30 days to 45 days",
+          "minDays": 30,
+          "maxDays": 45,
+          "generalRate": 3.5,
+          "seniorRate": 4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46 days to 60 days",
+          "minDays": 46,
+          "maxDays": 60,
+          "generalRate": 4,
+          "seniorRate": 4.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "61 days to 90 days",
+          "minDays": 61,
+          "maxDays": 90,
+          "generalRate": 3,
+          "seniorRate": 3.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91 days to 120 days",
+          "minDays": 91,
+          "maxDays": 120,
+          "generalRate": 3.5,
+          "seniorRate": 4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "121 days to 179 days",
+          "minDays": 121,
+          "maxDays": 179,
+          "generalRate": 2.9,
+          "seniorRate": 3.4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "180 days to 269 days",
+          "minDays": 180,
+          "maxDays": 269,
+          "generalRate": 4.5,
+          "seniorRate": 5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "270 days to less than 1 year",
+          "minDays": 270,
+          "maxDays": 365,
+          "generalRate": 5.5,
+          "seniorRate": 6,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 year",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 6.5,
+          "seniorRate": 7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 year to less than 2 years (444 days not included)",
+          "minDays": 365,
+          "maxDays": 730,
+          "generalRate": 6.4,
+          "seniorRate": 6.9,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "444 days",
+          "minDays": 444,
+          "maxDays": 444,
+          "generalRate": 6.6,
+          "seniorRate": 7.1,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "2 years to less than 3 years",
+          "minDays": 730,
+          "maxDays": 1095,
+          "generalRate": 6.4,
+          "seniorRate": 6.9,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 years and above",
+          "minDays": 1095,
+          "maxDays": 3650,
+          "generalRate": 6.1,
+          "seniorRate": 6.6,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live-secondary",
+        "method": "bankbazaar-iob-v1",
+        "sourceLabel": "BankBazaar",
+        "sourceUrl": "https://www.bankbazaar.com/fixed-deposit/iob-fixed-deposit-rate.html",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:52.960Z",
+        "lastSuccessAt": "2026-12-22T17:41:52.960Z",
+        "officialHttpStatus": 200,
+        "sourceHttpStatus": 200,
+        "tablesFound": 4,
+        "rowsParsed": 14,
+        "durationMs": 1600,
+        "bytes": 214082,
+        "sha256": "fd26d11d5efbc8b7",
+        "note": "Official site unavailable (Official page responded HTTP 200 (3 tables); using verified snapshot until custom parser is enabled) — live parsed 14 slabs from BankBazaar"
+      }
+    },
+    {
+      "id": "centralbank",
+      "name": "Central Bank of India",
+      "shortName": "CBI",
+      "category": "PSU",
+      "officialUrl": "https://centralbank.bank.in/en/domestic-term-deposit-interest-rate-per-annum",
+      "safetyLabel": "DICGC ₹5L • PSU",
+      "dicgcInsured": true,
+      "creditRating": "PSU",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Aligns with domestic retail term deposit rates (6–120 months)",
+      "savingsRate": {
+        "baseRate": 2.8,
+        "maxRate": 2.8,
+        "notes": "Domestic savings balance"
+      },
+      "prematurePenalty": "1.00% on premature withdrawal",
+      "seniorBonus": "+0.50% (60–79 yrs); +0.75% Super Senior (80+)",
+      "specialOfferings": [
+        {
+          "name": "Cent Super 444 Days (Callable)",
+          "tenure": "444 Days",
+          "generalRate": 7.05,
+          "seniorRate": 7.55,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "7.15% non-callable option available for deposits ≥ ₹1 Cr"
+        },
+        {
+          "name": "Cent Super 333 Days (Callable)",
+          "tenure": "333 Days",
+          "generalRate": 6.65,
+          "seniorRate": 7.15,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "7.25% senior non-callable option for ₹1 Cr+ deposits"
+        },
+        {
+          "name": "Cent Green Time Deposit",
+          "tenure": "2222 / 3333 Days",
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Green deposit funding eligible sustainable initiatives (1111d at 6.75%)"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 to 14 days",
+          "minDays": 7,
+          "maxDays": 14,
+          "generalRate": 3,
+          "seniorRate": 3.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "15 to 45 days",
+          "minDays": 15,
+          "maxDays": 45,
+          "generalRate": 3.5,
+          "seniorRate": 4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46 to 59 days",
+          "minDays": 46,
+          "maxDays": 59,
+          "generalRate": 4.25,
+          "seniorRate": 4.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "60 to 90 days",
+          "minDays": 60,
+          "maxDays": 90,
+          "generalRate": 4,
+          "seniorRate": 4.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91 to 179 days",
+          "minDays": 91,
+          "maxDays": 179,
+          "generalRate": 4.25,
+          "seniorRate": 4.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "180 to 270 days",
+          "minDays": 180,
+          "maxDays": 270,
+          "generalRate": 5.5,
+          "seniorRate": 6,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "271 to 364 days",
+          "minDays": 271,
+          "maxDays": 364,
+          "generalRate": 6,
+          "seniorRate": 6.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "333-Day (333 days)",
+          "minDays": 333,
+          "maxDays": 333,
+          "generalRate": 6.65,
+          "seniorRate": 7.15,
+          "superSeniorRate": null,
+          "nonCallableRate": 6.75,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "1 year to less than 2 years",
+          "minDays": 365,
+          "maxDays": 730,
+          "generalRate": 6.3,
+          "seniorRate": 6.8,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "444-Day (444 days)",
+          "minDays": 444,
+          "maxDays": 444,
+          "generalRate": 7.05,
+          "seniorRate": 7.55,
+          "superSeniorRate": null,
+          "nonCallableRate": 7.15,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "555-Day (555 days)",
+          "minDays": 555,
+          "maxDays": 555,
+          "generalRate": 6.3,
+          "seniorRate": 6.8,
+          "superSeniorRate": null,
+          "nonCallableRate": 6.4,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "2 years to less than 3 years",
+          "minDays": 730,
+          "maxDays": 1095,
+          "generalRate": 6.75,
+          "seniorRate": 7.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 years to 10 years",
+          "minDays": 1095,
+          "maxDays": 3650,
+          "generalRate": 6.5,
+          "seniorRate": 7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Cent Green Deposit (1111 days)",
+          "minDays": 1111,
+          "maxDays": 1111,
+          "generalRate": 6.75,
+          "seniorRate": 7.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "Cent Green Deposit (2222 days)",
+          "minDays": 2222,
+          "maxDays": 2222,
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "Cent Green Deposit (3333 days)",
+          "minDays": 3333,
+          "maxDays": 3333,
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live-secondary",
+        "method": "ratescan-centralbank-v1",
+        "sourceLabel": "RateScan.in",
+        "sourceUrl": "https://ratescan.in/bank/central/fixed-deposit-interest-rates/",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:53.065Z",
+        "lastSuccessAt": "2026-12-22T17:41:53.065Z",
+        "officialHttpStatus": 200,
+        "sourceHttpStatus": 200,
+        "tablesFound": 2,
+        "rowsParsed": 16,
+        "durationMs": 2269,
+        "bytes": 327461,
+        "sha256": "8e40dc2169d86ce7",
+        "note": "Official site unavailable (Official page responded HTTP 200 (10 tables); using verified snapshot until custom parser is enabled) — live parsed 16 slabs from RateScan.in"
+      }
+    },
+    {
+      "id": "ucobank",
+      "name": "UCO Bank",
+      "shortName": "UCO",
+      "category": "PSU",
+      "officialUrl": "https://www.uco.bank.in/interest-rates-on-deposit-schemes",
+      "safetyLabel": "DICGC ₹5L • PSU",
+      "dicgcInsured": true,
+      "creditRating": "PSU",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Follows domestic retail term deposit rates across 6–120 months",
+      "savingsRate": {
+        "baseRate": 2.5,
+        "maxRate": 2.5,
+        "notes": "Across all domestic savings balances (w.e.f. 23.06.2025)"
+      },
+      "prematurePenalty": "1.00% on premature closure (nil on select short slabs)",
+      "seniorBonus": "+0.25% up to 1 Year; +0.50% above 1 Year (60+)",
+      "specialOfferings": [
+        {
+          "name": "UCO 535 Days Special FD",
+          "tenure": "535 Days",
+          "generalRate": 6.85,
+          "seniorRate": 7.35,
+          "minAmount": "₹10,000",
+          "callable": true,
+          "highlights": "Peak retail term deposit slab (w.e.f. 07.12.2026)"
+        },
+        {
+          "name": "UCO 444 Days Special FD",
+          "tenure": "444 Days",
+          "generalRate": 6.6,
+          "seniorRate": 7.1,
+          "minAmount": "₹10,000",
+          "callable": true,
+          "highlights": "Medium-term callable retail special deposit"
+        },
+        {
+          "name": "UCO Green Deposit",
+          "tenure": "1000 / 2000 / 3000 Days",
+          "generalRate": 6.3,
+          "seniorRate": 6.8,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Dedicated green financing term deposit across 3 fixed tenors"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7-14 days",
+          "minDays": 7,
+          "maxDays": 14,
+          "generalRate": 2.9,
+          "seniorRate": 3.15,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "15-29 days",
+          "minDays": 15,
+          "maxDays": 29,
+          "generalRate": 2.9,
+          "seniorRate": 3.15,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "30-45 days",
+          "minDays": 30,
+          "maxDays": 45,
+          "generalRate": 3,
+          "seniorRate": 3.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46-60 days",
+          "minDays": 46,
+          "maxDays": 60,
+          "generalRate": 3.5,
+          "seniorRate": 3.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "61-90 days",
+          "minDays": 61,
+          "maxDays": 90,
+          "generalRate": 3.5,
+          "seniorRate": 3.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91-120 days",
+          "minDays": 91,
+          "maxDays": 120,
+          "generalRate": 4.25,
+          "seniorRate": 4.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "121-150 days",
+          "minDays": 121,
+          "maxDays": 150,
+          "generalRate": 4.25,
+          "seniorRate": 4.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "151-180 days",
+          "minDays": 151,
+          "maxDays": 180,
+          "generalRate": 4.75,
+          "seniorRate": 5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "181-364 days",
+          "minDays": 181,
+          "maxDays": 364,
+          "generalRate": 5.25,
+          "seniorRate": 5.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 year",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 6.25,
+          "seniorRate": 6.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 1 year-443 days",
+          "minDays": 366,
+          "maxDays": 443,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "444 days",
+          "minDays": 444,
+          "maxDays": 444,
+          "generalRate": 6.6,
+          "seniorRate": 7.1,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "445 days to 534 days",
+          "minDays": 445,
+          "maxDays": 534,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "535 days",
+          "minDays": 535,
+          "maxDays": 535,
+          "generalRate": 6.85,
+          "seniorRate": 7.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "536 days to 2 years",
+          "minDays": 536,
+          "maxDays": 730,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 2 years - 999 days",
+          "minDays": 731,
+          "maxDays": 999,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1000 days (Green Deposit)",
+          "minDays": 1000,
+          "maxDays": 1000,
+          "generalRate": 6.3,
+          "seniorRate": 6.8,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "1001 days to 3 years",
+          "minDays": 1001,
+          "maxDays": 1095,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 3 years - 5 years",
+          "minDays": 1095,
+          "maxDays": 1825,
+          "generalRate": 6,
+          "seniorRate": 6.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 5 years - 1999 days",
+          "minDays": 1826,
+          "maxDays": 1999,
+          "generalRate": 6,
+          "seniorRate": 6.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2000 days (Green Deposit)",
+          "minDays": 2000,
+          "maxDays": 2000,
+          "generalRate": 6.3,
+          "seniorRate": 6.8,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "2001 days to 2999 days",
+          "minDays": 2001,
+          "maxDays": 2999,
+          "generalRate": 6,
+          "seniorRate": 6.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3000 days (Green Deposit)",
+          "minDays": 3000,
+          "maxDays": 3000,
+          "generalRate": 6.3,
+          "seniorRate": 6.8,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "Above 3000 days",
+          "minDays": 3001,
+          "maxDays": 3650,
+          "generalRate": 6,
+          "seniorRate": 6.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": "07.12.2026",
+      "scrapeMeta": {
+        "status": "live",
+        "method": "uco-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:53.110Z",
+        "lastSuccessAt": "2026-12-22T17:41:53.110Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 9,
+        "rowsParsed": 24,
+        "durationMs": 919,
+        "bytes": 268977,
+        "sha256": "8cb6a2d4827a830c",
+        "note": "Parsed 24 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "hdfc",
+      "name": "HDFC Bank",
+      "shortName": "HDFC",
+      "category": "Private",
+      "officialUrl": "https://www.hdfc.bank.in/fixed-deposit/fd-interest-rate",
+      "safetyLabel": "DICGC ₹5L • D-SIB",
+      "dicgcInsured": true,
+      "creditRating": "D-SIB Private Leader",
+      "minFdAmount": "₹5,000",
+      "rdNote": "Same as regular FD rates (6–120 months); ₹100 min installment",
+      "savingsRate": {
+        "baseRate": 2.75,
+        "maxRate": 3.25,
+        "notes": "Tiered domestic savings account"
+      },
+      "prematurePenalty": "1.00% on premature withdrawal",
+      "seniorBonus": "+0.50% (60+); +0.60% on select 2Y1d–3Y slabs",
+      "specialOfferings": [
+        {
+          "name": "HDFC 35-Month Special Slab",
+          "tenure": "2Y 11M (35M)",
+          "generalRate": 6.9,
+          "seniorRate": 7.5,
+          "minAmount": "₹5,000",
+          "callable": true,
+          "highlights": "Extra 10 bps senior boost (60 bps over regular)"
+        },
+        {
+          "name": "HDFC 55-Month Special Slab",
+          "tenure": "4Y 7M (55M)",
+          "generalRate": 6.75,
+          "seniorRate": 7.25,
+          "minAmount": "₹5,000",
+          "callable": true,
+          "highlights": "Long-term special tenure deposit bucket"
+        },
+        {
+          "name": "HDFC Five Year Tax Saving FD",
+          "tenure": "5 Years",
+          "generalRate": 6.75,
+          "seniorRate": 7.25,
+          "minAmount": "₹100",
+          "callable": false,
+          "highlights": "5-year lock-in under Sec 80C"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 - 14 days",
+          "minDays": 7,
+          "maxDays": 14,
+          "generalRate": 3,
+          "seniorRate": 3.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "15-29 days",
+          "minDays": 15,
+          "maxDays": 29,
+          "generalRate": 3,
+          "seniorRate": 3.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "30-45 days",
+          "minDays": 30,
+          "maxDays": 45,
+          "generalRate": 3.3,
+          "seniorRate": 3.8,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46-60 days",
+          "minDays": 46,
+          "maxDays": 60,
+          "generalRate": 4.3,
+          "seniorRate": 4.8,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "61-89 days",
+          "minDays": 61,
+          "maxDays": 89,
+          "generalRate": 4.8,
+          "seniorRate": 5.3,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "90 days <= 6 months",
+          "minDays": 90,
+          "maxDays": 183,
+          "generalRate": 4.85,
+          "seniorRate": 5.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "6 months 1 day <=9 months",
+          "minDays": 184,
+          "maxDays": 274,
+          "generalRate": 5.75,
+          "seniorRate": 6.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "9 months 1 day to < 1 Year",
+          "minDays": 275,
+          "maxDays": 365,
+          "generalRate": 6,
+          "seniorRate": 6.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 Year to < 15 months",
+          "minDays": 365,
+          "maxDays": 457,
+          "generalRate": 6.6,
+          "seniorRate": 7.1,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "15 months to < 18 months",
+          "minDays": 457,
+          "maxDays": 548,
+          "generalRate": 6.65,
+          "seniorRate": 7.15,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "18 months to < 21 months",
+          "minDays": 548,
+          "maxDays": 639,
+          "generalRate": 6.75,
+          "seniorRate": 7.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "21 months to 2 years",
+          "minDays": 639,
+          "maxDays": 730,
+          "generalRate": 6.75,
+          "seniorRate": 7.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2 Years 1 day to < 2 Year 11 Months",
+          "minDays": 731,
+          "maxDays": 1065,
+          "generalRate": 6.9,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2 Years 11 Months (35 months)",
+          "minDays": 1065,
+          "maxDays": 1065,
+          "generalRate": 6.9,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "2 Years 11 Months 1 day <= 3 Year",
+          "minDays": 1066,
+          "maxDays": 1095,
+          "generalRate": 6.9,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 Years 1 day to < 4 Years 7 Months",
+          "minDays": 1096,
+          "maxDays": 1673,
+          "generalRate": 6.75,
+          "seniorRate": 7.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "4 Year 7 Months (55 months)",
+          "minDays": 1673,
+          "maxDays": 1673,
+          "generalRate": 6.75,
+          "seniorRate": 7.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "4 Year 7 Months 1 day <=5 Years",
+          "minDays": 1674,
+          "maxDays": 1825,
+          "generalRate": 6.75,
+          "seniorRate": 7.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "5 Years 1 day to 10 Years",
+          "minDays": 1826,
+          "maxDays": 3650,
+          "generalRate": 6.75,
+          "seniorRate": 7.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live",
+        "method": "hdfc-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:53.156Z",
+        "lastSuccessAt": "2026-12-22T17:41:53.156Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 10,
+        "rowsParsed": 19,
+        "durationMs": 399,
+        "bytes": 1739883,
+        "sha256": "f6f652f0fec9e528",
+        "note": "Parsed 19 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "icici",
+      "name": "ICICI Bank",
+      "shortName": "ICICI",
+      "category": "Private",
+      "officialUrl": "https://www.icici.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates",
+      "safetyLabel": "DICGC ₹5L • D-SIB",
+      "dicgcInsured": true,
+      "creditRating": "D-SIB Private Leader",
+      "minFdAmount": "₹10,000",
+      "rdNote": "Same rate as callable domestic FD (6–120 months)",
+      "savingsRate": {
+        "baseRate": 2.75,
+        "maxRate": 3.25,
+        "notes": "Domestic savings balance"
+      },
+      "prematurePenalty": "0.50% (<1Y); 1.00% (1–5Y)",
+      "seniorBonus": "+0.50%–0.60% (60+) on tenures ≥ 185 days",
+      "specialOfferings": [
+        {
+          "name": "ICICI Peak Callable FD (3–5Y)",
+          "tenure": "3Y 1D – 5Y",
+          "generalRate": 6.5,
+          "seniorRate": 7.1,
+          "minAmount": "₹10,000",
+          "callable": true,
+          "highlights": "Highest callable rate slab with +60 bps senior premium"
+        },
+        {
+          "name": "ICICI Non-Callable Term Deposit",
+          "tenure": "3Y 1D – 10Y",
+          "generalRate": 6.55,
+          "seniorRate": 6.55,
+          "minAmount": "₹1 Cr+",
+          "callable": false,
+          "highlights": "Slightly elevated card rate without premature withdrawal"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 to 29 Days",
+          "minDays": 7,
+          "maxDays": 29,
+          "generalRate": 3.5,
+          "seniorRate": 3.5,
+          "superSeniorRate": null,
+          "nonCallableRate": 3.5,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "30 to 45 Days",
+          "minDays": 30,
+          "maxDays": 45,
+          "generalRate": 4.25,
+          "seniorRate": 4.25,
+          "superSeniorRate": null,
+          "nonCallableRate": 4.25,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46 to 60 Days",
+          "minDays": 46,
+          "maxDays": 60,
+          "generalRate": 4.5,
+          "seniorRate": 4.5,
+          "superSeniorRate": null,
+          "nonCallableRate": 4.5,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "61 to 90 Days",
+          "minDays": 61,
+          "maxDays": 90,
+          "generalRate": 4.75,
+          "seniorRate": 4.75,
+          "superSeniorRate": null,
+          "nonCallableRate": 5.25,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91 to 184 Days",
+          "minDays": 91,
+          "maxDays": 184,
+          "generalRate": 5.25,
+          "seniorRate": 5.25,
+          "superSeniorRate": null,
+          "nonCallableRate": 5.9,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "185 to 270 Days",
+          "minDays": 185,
+          "maxDays": 270,
+          "generalRate": 5.5,
+          "seniorRate": 6,
+          "superSeniorRate": null,
+          "nonCallableRate": 6.15,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "271 Days to < 1 Year",
+          "minDays": 271,
+          "maxDays": 365,
+          "generalRate": 5.5,
+          "seniorRate": 6,
+          "superSeniorRate": null,
+          "nonCallableRate": 6.15,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 Year to 389 Days",
+          "minDays": 365,
+          "maxDays": 389,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": 6.5,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "390 Days to < 18 Months",
+          "minDays": 390,
+          "maxDays": 548,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": 6.3,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "18 Months to 2 Years",
+          "minDays": 548,
+          "maxDays": 730,
+          "generalRate": 6.3,
+          "seniorRate": 6.8,
+          "superSeniorRate": null,
+          "nonCallableRate": 6.35,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2 Years 1 Day to 3 Years",
+          "minDays": 731,
+          "maxDays": 1095,
+          "generalRate": 6.45,
+          "seniorRate": 6.95,
+          "superSeniorRate": null,
+          "nonCallableRate": 6.5,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 Years 1 Day to 5 Years",
+          "minDays": 1096,
+          "maxDays": 1825,
+          "generalRate": 6.5,
+          "seniorRate": 7.1,
+          "superSeniorRate": null,
+          "nonCallableRate": 6.55,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "5 Years 1 Day to 10 Years",
+          "minDays": 1826,
+          "maxDays": 3650,
+          "generalRate": 6.5,
+          "seniorRate": 7,
+          "superSeniorRate": null,
+          "nonCallableRate": 6.55,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live",
+        "method": "icici-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:53.290Z",
+        "lastSuccessAt": "2026-12-22T17:41:53.290Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 2,
+        "rowsParsed": 13,
+        "durationMs": 1025,
+        "bytes": 1186883,
+        "sha256": "1422042752e566b5",
+        "note": "Parsed 13 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "axis",
+      "name": "Axis Bank",
+      "shortName": "Axis",
+      "category": "Private",
+      "officialUrl": "https://www.axis.bank.in/deposits/fixed-deposits/fd-interest-rates",
+      "safetyLabel": "DICGC ₹5L • Private",
+      "dicgcInsured": true,
+      "creditRating": "Private Tier-1",
+      "minFdAmount": "₹5,000",
+      "rdNote": "Matches Axis Bank domestic FD slabs (6–120 months)",
+      "savingsRate": {
+        "baseRate": 2.75,
+        "maxRate": 3.25,
+        "notes": "Tiered savings deposit"
+      },
+      "prematurePenalty": "Nil on first 25% withdrawn; 1.00% on rest",
+      "seniorBonus": "+0.50% to +0.75% (60+) on select 18M–<2Y slab",
+      "specialOfferings": [
+        {
+          "name": "Axis 18M to <2Y Peak Slab",
+          "tenure": "18M – <2Y",
+          "generalRate": 6.75,
+          "seniorRate": 7.5,
+          "minAmount": "₹5,000",
+          "callable": true,
+          "highlights": "+75 bps senior citizen premium on flagship slab"
+        },
+        {
+          "name": "Axis Tax Saver FD",
+          "tenure": "5 Years",
+          "generalRate": 6.6,
+          "seniorRate": 7.1,
+          "minAmount": "₹100",
+          "callable": false,
+          "highlights": "5-year Section 80C tax-saving deposit"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7–29 Days",
+          "minDays": 7,
+          "maxDays": 29,
+          "generalRate": 3,
+          "seniorRate": 3.5
+        },
+        {
+          "tenureLabel": "30–45 Days",
+          "minDays": 30,
+          "maxDays": 45,
+          "generalRate": 3.5,
+          "seniorRate": 4
+        },
+        {
+          "tenureLabel": "46–60 Days",
+          "minDays": 46,
+          "maxDays": 60,
+          "generalRate": 4.25,
+          "seniorRate": 4.75
+        },
+        {
+          "tenureLabel": "61–90 Days",
+          "minDays": 61,
+          "maxDays": 90,
+          "generalRate": 4.5,
+          "seniorRate": 5
+        },
+        {
+          "tenureLabel": "91–180 Days",
+          "minDays": 91,
+          "maxDays": 180,
+          "generalRate": 5,
+          "seniorRate": 5.5
+        },
+        {
+          "tenureLabel": "181 Days to <1 Year",
+          "minDays": 181,
+          "maxDays": 364,
+          "generalRate": 5.85,
+          "seniorRate": 6.35
+        },
+        {
+          "tenureLabel": "11M 22D to 1Y 10D",
+          "minDays": 356,
+          "maxDays": 375,
+          "generalRate": 6.65,
+          "seniorRate": 7.15
+        },
+        {
+          "tenureLabel": "11 months 22 days to 1 year 10 days",
+          "minDays": 357,
+          "maxDays": 375,
+          "generalRate": 6.65,
+          "seniorRate": 7.15,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "18M to <2Y",
+          "minDays": 547,
+          "maxDays": 729,
+          "generalRate": 6.75,
+          "seniorRate": 7.5,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "18 months < 2 years",
+          "minDays": 548,
+          "maxDays": 730,
+          "generalRate": 6.75,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2Y to <5Y",
+          "minDays": 730,
+          "maxDays": 1824,
+          "generalRate": 6.65,
+          "seniorRate": 7.15
+        },
+        {
+          "tenureLabel": "5Y to 10Y",
+          "minDays": 1825,
+          "maxDays": 3650,
+          "generalRate": 6.6,
+          "seniorRate": 7.1
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live",
+        "method": "axis-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:53.567Z",
+        "lastSuccessAt": "2026-12-22T17:41:53.567Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 2,
+        "rowsParsed": 12,
+        "durationMs": 201,
+        "bytes": 767128,
+        "sha256": "6fe7fb9f4491364a",
+        "note": "Parsed 2 live peak slabs from official HTML (+10 baseline tenures)"
+      }
+    },
+    {
+      "id": "kotak",
+      "name": "Kotak Mahindra Bank",
+      "shortName": "Kotak",
+      "category": "Private",
+      "officialUrl": "https://www.kotak.bank.in/en/personal-banking/deposits/fixed-deposit/fixed-deposit-interest-rate.html",
+      "safetyLabel": "DICGC ₹5L • Private",
+      "dicgcInsured": true,
+      "creditRating": "Private Tier-1",
+      "minFdAmount": "₹5,000",
+      "rdNote": "Matches Kotak domestic FD card rates (6–120 months)",
+      "savingsRate": {
+        "baseRate": 2.75,
+        "maxRate": 3.5,
+        "notes": "Domestic savings account"
+      },
+      "prematurePenalty": "Nil ≤180d; 0.50% (181–364d); 1.00% (≥365d)",
+      "seniorBonus": "+0.50% (60+)",
+      "specialOfferings": [
+        {
+          "name": "Kotak 390–391 Days Special FD",
+          "tenure": "390–391 Days",
+          "generalRate": 6.8,
+          "seniorRate": 7.3,
+          "minAmount": "₹5,000",
+          "callable": true,
+          "highlights": "High-liquidity short special tenure with 1% penalty only ≥365d"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "1 year",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 6.6,
+          "seniorRate": 7.1,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2 years",
+          "minDays": 730,
+          "maxDays": 730,
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 years",
+          "minDays": 1095,
+          "maxDays": 1095,
+          "generalRate": 6.75,
+          "seniorRate": 7.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "4 years",
+          "minDays": 1460,
+          "maxDays": 1460,
+          "generalRate": 6.75,
+          "seniorRate": 7.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "5 years",
+          "minDays": 1825,
+          "maxDays": 1825,
+          "generalRate": 6.75,
+          "seniorRate": 7.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live-secondary",
+        "method": "paisabazaar-kotak-v1",
+        "sourceLabel": "Paisabazaar",
+        "sourceUrl": "https://www.paisabazaar.com/fixed-deposit/kotak-mahindra-bank-fd-rates/",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:53.781Z",
+        "lastSuccessAt": "2026-12-22T17:41:53.781Z",
+        "officialHttpStatus": 200,
+        "sourceHttpStatus": 200,
+        "tablesFound": 7,
+        "rowsParsed": 5,
+        "durationMs": 326,
+        "bytes": 531895,
+        "sha256": "e1cc55ecdcff0e95",
+        "note": "Official site unavailable (Official page responded HTTP 200 (4 tables); using verified snapshot until custom parser is enabled) — live parsed 5 slabs from Paisabazaar"
+      }
+    },
+    {
+      "id": "idfc",
+      "name": "IDFC FIRST Bank",
+      "shortName": "IDFC FIRST",
+      "category": "Private",
+      "officialUrl": "https://www.idfcfirst.bank.in/personal-banking/deposits/fixed-deposit/fd-interest-rates",
+      "safetyLabel": "DICGC ₹5L • Private",
+      "dicgcInsured": true,
+      "creditRating": "Private Tier-1",
+      "minFdAmount": "₹10,000",
+      "rdNote": "Same rates as domestic retail FD (6–120 months)",
+      "savingsRate": {
+        "baseRate": 3,
+        "maxRate": 7,
+        "notes": "Up to 7.00% p.a. slab-based with monthly interest credit"
+      },
+      "prematurePenalty": "Nil for Senior Citizens; 1.00% General",
+      "seniorBonus": "+0.25%–0.50% (60+) + zero premature withdrawal penalty",
+      "specialOfferings": [
+        {
+          "name": "IDFC FIRST 500 Days – 2Y Peak FD",
+          "tenure": "500 Days – 2Y",
+          "generalRate": 7.5,
+          "seniorRate": 7.75,
+          "minAmount": "₹10,000",
+          "callable": true,
+          "highlights": "Highest rate among top-tier private banks (w.e.f. 12 Dec 2026)"
+        },
+        {
+          "name": "IDFC FIRST Tax Saver FD",
+          "tenure": "5 Years",
+          "generalRate": 6.75,
+          "seniorRate": 7,
+          "minAmount": "₹10,000",
+          "callable": false,
+          "highlights": "5-year Section 80C tax-saving deposit"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 days – 29 days",
+          "minDays": 7,
+          "maxDays": 29,
+          "generalRate": 3.25,
+          "seniorRate": 3.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "30 days – 45 days",
+          "minDays": 30,
+          "maxDays": 45,
+          "generalRate": 3.5,
+          "seniorRate": 3.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46 days – 90 days",
+          "minDays": 46,
+          "maxDays": 90,
+          "generalRate": 4.5,
+          "seniorRate": 4.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91 days – 180 days",
+          "minDays": 91,
+          "maxDays": 180,
+          "generalRate": 5,
+          "seniorRate": 5.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "181 days – less than 1 Year",
+          "minDays": 181,
+          "maxDays": 365,
+          "generalRate": 6.5,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 year – 370 days",
+          "minDays": 365,
+          "maxDays": 370,
+          "generalRate": 6.5,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "371 days – 499 days",
+          "minDays": 371,
+          "maxDays": 499,
+          "generalRate": 7,
+          "seniorRate": 7.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "500 days – 2 years",
+          "minDays": 500,
+          "maxDays": 730,
+          "generalRate": 7.5,
+          "seniorRate": 7.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "2 years 1 day – 3 years",
+          "minDays": 731,
+          "maxDays": 1095,
+          "generalRate": 7.1,
+          "seniorRate": 7.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 years 1 day – 5 years",
+          "minDays": 1096,
+          "maxDays": 1825,
+          "generalRate": 6.75,
+          "seniorRate": 7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "5 years 1 day – 10 years",
+          "minDays": 1826,
+          "maxDays": 3650,
+          "generalRate": 6,
+          "seniorRate": 6.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": "12th December 2026",
+      "scrapeMeta": {
+        "status": "live",
+        "method": "idfc-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:54.040Z",
+        "lastSuccessAt": "2026-12-22T17:41:54.040Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 3,
+        "rowsParsed": 11,
+        "durationMs": 848,
+        "bytes": 2135488,
+        "sha256": "9f0fa4a582fb37b4",
+        "note": "Parsed 11 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "indusind",
+      "name": "IndusInd Bank",
+      "shortName": "IndusInd",
+      "category": "Private",
+      "officialUrl": "https://www.indusind.bank.in/in/en/personal/fixed-deposit-interest-rate.html",
+      "safetyLabel": "DICGC ₹5L • Private",
+      "dicgcInsured": true,
+      "creditRating": "Private Tier-1",
+      "minFdAmount": "₹10,000",
+      "rdNote": "Aligns with standard domestic FD slabs",
+      "savingsRate": {
+        "baseRate": 3.5,
+        "maxRate": 6,
+        "notes": "Up to 6.00% p.a. on higher balance slabs"
+      },
+      "prematurePenalty": "1.00% on premature withdrawal",
+      "seniorBonus": "+0.50% to +0.60% (60+)",
+      "specialOfferings": [
+        {
+          "name": "IndusInd 2Y–3Y Peak FD",
+          "tenure": "2–3 Years",
+          "generalRate": 7.25,
+          "seniorRate": 7.85,
+          "minAmount": "₹10,000",
+          "callable": true,
+          "highlights": "+60 bps senior citizen bonus on flagship 2–3Y slab"
+        },
+        {
+          "name": "IndusInd Tax Saver FD",
+          "tenure": "5 Years",
+          "generalRate": 6.65,
+          "seniorRate": 7.15,
+          "minAmount": "₹100",
+          "callable": false,
+          "highlights": "Sec 80C tax-deductible term deposit"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 days to 30 days",
+          "minDays": 7,
+          "maxDays": 30,
+          "generalRate": 3.25,
+          "seniorRate": 3.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "31 days to 45 days",
+          "minDays": 31,
+          "maxDays": 45,
+          "generalRate": 3.5,
+          "seniorRate": 4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46 days to 60 days",
+          "minDays": 46,
+          "maxDays": 60,
+          "generalRate": 4.5,
+          "seniorRate": 5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "61 days to 90 days",
+          "minDays": 61,
+          "maxDays": 90,
+          "generalRate": 4.75,
+          "seniorRate": 5.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91 days to 120 days",
+          "minDays": 91,
+          "maxDays": 120,
+          "generalRate": 5,
+          "seniorRate": 5.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "121 days to 179 days",
+          "minDays": 121,
+          "maxDays": 179,
+          "generalRate": 5,
+          "seniorRate": 5.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "180 days",
+          "minDays": 180,
+          "maxDays": 180,
+          "generalRate": 6,
+          "seniorRate": 6.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "181 days to 210 days",
+          "minDays": 181,
+          "maxDays": 210,
+          "generalRate": 5.75,
+          "seniorRate": 6.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "211 days to 269 days",
+          "minDays": 211,
+          "maxDays": 269,
+          "generalRate": 6,
+          "seniorRate": 6.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "270 days to 364 days",
+          "minDays": 270,
+          "maxDays": 364,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 Year to below 1 Year 6 Month",
+          "minDays": 365,
+          "maxDays": 548,
+          "generalRate": 6.75,
+          "seniorRate": 7.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 Year 6 months to below 1 Year 7 months",
+          "minDays": 548,
+          "maxDays": 578,
+          "generalRate": 6.9,
+          "seniorRate": 7.4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 Year 7 months to below 2 Years",
+          "minDays": 578,
+          "maxDays": 730,
+          "generalRate": 6.9,
+          "seniorRate": 7.4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2 Years to 3 Years",
+          "minDays": 730,
+          "maxDays": 1095,
+          "generalRate": 7.25,
+          "seniorRate": 7.85,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 3 Years up to below 61 Months",
+          "minDays": 1095,
+          "maxDays": 1857,
+          "generalRate": 6.65,
+          "seniorRate": 7.15,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "61 Months and above",
+          "minDays": 1857,
+          "maxDays": 3650,
+          "generalRate": 6.5,
+          "seniorRate": 7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Tax Saver (5 years)",
+          "minDays": 1825,
+          "maxDays": 1825,
+          "generalRate": 6.65,
+          "seniorRate": 7.15,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live",
+        "method": "indusind-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:54.113Z",
+        "lastSuccessAt": "2026-12-22T17:41:54.113Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 4,
+        "rowsParsed": 17,
+        "durationMs": 900,
+        "bytes": 690227,
+        "sha256": "01ded5f1d09c2fbf",
+        "note": "Parsed 17 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "idbi",
+      "name": "IDBI Bank",
+      "shortName": "IDBI",
+      "category": "Private",
+      "officialUrl": "https://www.idbi.bank.in/interest-rates.aspx",
+      "safetyLabel": "DICGC ₹5L • Private",
+      "dicgcInsured": true,
+      "creditRating": "Private (Govt/LIC Promoted)",
+      "minFdAmount": "₹10,000",
+      "rdNote": "Matches retail term deposit slab rates",
+      "savingsRate": {
+        "baseRate": 2.5,
+        "maxRate": 3,
+        "notes": "2.50% up to ₹1L; 2.60% ₹5L–₹5 Cr"
+      },
+      "prematurePenalty": "1.00% on premature withdrawal",
+      "seniorBonus": "+0.50% (60+)",
+      "specialOfferings": [
+        {
+          "name": "IDBI 5-Year Peak / Tax Saver FD",
+          "tenure": "5 Years",
+          "generalRate": 6.85,
+          "seniorRate": 7.35,
+          "minAmount": "₹10,000",
+          "callable": false,
+          "highlights": "Strong 5-year rate among scheduled commercial banks"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "1 Year",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 6.45,
+          "seniorRate": 6.95,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": ">1 Year to 2 Years",
+          "minDays": 365,
+          "maxDays": 730,
+          "generalRate": 6.55,
+          "seniorRate": 7.05,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "> 2 Years to <3years",
+          "minDays": 730,
+          "maxDays": 1095,
+          "generalRate": 6.65,
+          "seniorRate": 7.15,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 years to <5 years",
+          "minDays": 1095,
+          "maxDays": 1825,
+          "generalRate": 6.5,
+          "seniorRate": 7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "5 years",
+          "minDays": 1825,
+          "maxDays": 1825,
+          "generalRate": 6.85,
+          "seniorRate": 7.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": ">5 years to 7 years",
+          "minDays": 1825,
+          "maxDays": 2555,
+          "generalRate": 5.95,
+          "seniorRate": 6.45,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": ">7 years to 10 years",
+          "minDays": 2555,
+          "maxDays": 3650,
+          "generalRate": 5.9,
+          "seniorRate": 6.4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": "Dec 14, 2026",
+      "scrapeMeta": {
+        "status": "live",
+        "method": "idbi-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:54.326Z",
+        "lastSuccessAt": "2026-12-22T17:41:54.326Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 66,
+        "rowsParsed": 7,
+        "durationMs": 1101,
+        "bytes": 262941,
+        "sha256": "4e1a2f61e54639cb",
+        "note": "Parsed 7 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "rbl",
+      "name": "RBL Bank",
+      "shortName": "RBL",
+      "category": "Private",
+      "officialUrl": "https://www.rbl.bank.in/interest-rates",
+      "safetyLabel": "DICGC ₹5L • Private",
+      "dicgcInsured": true,
+      "creditRating": "Private Scheduled",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Aligns with retail FD card rates (6–120 months)",
+      "savingsRate": {
+        "baseRate": 3,
+        "maxRate": 6,
+        "notes": "3.00% ≤₹5L; 5.00% ₹5L–₹10L; 6.00% ₹10L–₹3 Cr"
+      },
+      "prematurePenalty": "Nil for Senior Citizens; 1.00% General",
+      "seniorBonus": "+0.50% (60+); +0.75% Super Senior (80+)",
+      "specialOfferings": [
+        {
+          "name": "RBL 18M–36M Highest Rate FD",
+          "tenure": "18M – 36M",
+          "generalRate": 7.4,
+          "seniorRate": 7.9,
+          "superSeniorRate": 8.15,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Top private bank yield; 8.15% p.a. for Super Senior Citizens"
+        },
+        {
+          "name": "RBL Tax Savings FD",
+          "tenure": "5 Years",
+          "generalRate": 6.7,
+          "seniorRate": 7.2,
+          "superSeniorRate": 7.45,
+          "minAmount": "₹100",
+          "callable": false,
+          "highlights": "5-year Section 80C lock-in deposit"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 days to 14 days",
+          "minDays": 7,
+          "maxDays": 14,
+          "generalRate": 3.5,
+          "seniorRate": 4,
+          "superSeniorRate": 4.25,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "15 days to 45 days",
+          "minDays": 15,
+          "maxDays": 45,
+          "generalRate": 4,
+          "seniorRate": 4.5,
+          "superSeniorRate": 4.75,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46 days to 90 days",
+          "minDays": 46,
+          "maxDays": 90,
+          "generalRate": 4.5,
+          "seniorRate": 5,
+          "superSeniorRate": 5.25,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91 days to 180 days",
+          "minDays": 91,
+          "maxDays": 180,
+          "generalRate": 4.75,
+          "seniorRate": 5.25,
+          "superSeniorRate": 5.5,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "181 days to 240 days",
+          "minDays": 181,
+          "maxDays": 240,
+          "generalRate": 5.7,
+          "seniorRate": 6.2,
+          "superSeniorRate": 6.45,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "241 days to 364 days",
+          "minDays": 241,
+          "maxDays": 364,
+          "generalRate": 6.05,
+          "seniorRate": 6.55,
+          "superSeniorRate": 6.8,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "365 days (12 months) to less than 18 months",
+          "minDays": 365,
+          "maxDays": 548,
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "superSeniorRate": 7.75,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "18 months to 36 months",
+          "minDays": 548,
+          "maxDays": 1096,
+          "generalRate": 7.4,
+          "seniorRate": 7.9,
+          "superSeniorRate": 8.15,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "36 months 1 day to less than 60 months",
+          "minDays": 1097,
+          "maxDays": 1826,
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "superSeniorRate": 7.75,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "60 months to 120 months",
+          "minDays": 1826,
+          "maxDays": 3653,
+          "generalRate": 6.7,
+          "seniorRate": 7.2,
+          "superSeniorRate": 7.45,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Tax Savings Fixed Deposits (60 months)",
+          "minDays": 1826,
+          "maxDays": 1826,
+          "generalRate": 6.7,
+          "seniorRate": 7.2,
+          "superSeniorRate": 7.45,
+          "nonCallableRate": null,
+          "isSpecial": true
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live",
+        "method": "rbl-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:54.564Z",
+        "lastSuccessAt": "2026-12-22T17:41:54.564Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 7,
+        "rowsParsed": 11,
+        "durationMs": 588,
+        "bytes": 760462,
+        "sha256": "34c16de42c52e158",
+        "note": "Parsed 11 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "bandhan",
+      "name": "Bandhan Bank",
+      "shortName": "Bandhan",
+      "category": "Private",
+      "officialUrl": "https://bandhan.bank.in/fixed-deposit",
+      "safetyLabel": "DICGC ₹5L • Private",
+      "dicgcInsured": true,
+      "creditRating": "Private Scheduled",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Aligns with retail FD card rates (6–120 months)",
+      "savingsRate": {
+        "baseRate": 2.7,
+        "maxRate": 4.85,
+        "notes": "2.70% up to ₹5L; 4.85% ₹5L–₹10L"
+      },
+      "prematurePenalty": "1.00% on premature withdrawal",
+      "seniorBonus": "+0.50% to +0.75% (60+)",
+      "specialOfferings": [
+        {
+          "name": "Bandhan 2Y–<3Y Peak Rate FD",
+          "tenure": "2Y to <3Y",
+          "generalRate": 7.45,
+          "seniorRate": 7.95,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "7.45% general / 7.95% senior callable retail FD"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 days to 14 days",
+          "minDays": 7,
+          "maxDays": 14,
+          "generalRate": 2.95,
+          "seniorRate": 3.7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "15 days to 30 days",
+          "minDays": 15,
+          "maxDays": 30,
+          "generalRate": 2.95,
+          "seniorRate": 3.7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "31 days to less than 2 months",
+          "minDays": 31,
+          "maxDays": 61,
+          "generalRate": 3.45,
+          "seniorRate": 4.2,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2 months to less than 3 months",
+          "minDays": 61,
+          "maxDays": 91,
+          "generalRate": 4.2,
+          "seniorRate": 4.95,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 months to less than 6 months",
+          "minDays": 91,
+          "maxDays": 183,
+          "generalRate": 4.2,
+          "seniorRate": 4.95,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "6 months to less than 1 year",
+          "minDays": 183,
+          "maxDays": 365,
+          "generalRate": 4.2,
+          "seniorRate": 4.95,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 year",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 year 1 day to 1 year 9 months",
+          "minDays": 366,
+          "maxDays": 639,
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 year 9 months 1 day to less than 2 years",
+          "minDays": 640,
+          "maxDays": 730,
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2 years to less than 3 years",
+          "minDays": 730,
+          "maxDays": 1095,
+          "generalRate": 7.45,
+          "seniorRate": 7.95,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 years to less than 5 years",
+          "minDays": 1095,
+          "maxDays": 1825,
+          "generalRate": 7.25,
+          "seniorRate": 7.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "5 years to up to 10 years",
+          "minDays": 1825,
+          "maxDays": 3650,
+          "generalRate": 5.85,
+          "seniorRate": 6.6,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live",
+        "method": "bandhan-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:54.621Z",
+        "lastSuccessAt": "2026-12-22T17:41:54.621Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 2,
+        "rowsParsed": 12,
+        "durationMs": 887,
+        "bytes": 148540,
+        "sha256": "79c6d948bca723c4",
+        "note": "Parsed 12 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "ujjivan",
+      "name": "Ujjivan Small Finance Bank",
+      "shortName": "Ujjivan SFB",
+      "category": "SFB",
+      "officialUrl": "https://www.ujjivansfb.bank.in/interest-rates",
+      "safetyLabel": "DICGC ₹5L • SFB",
+      "dicgcInsured": true,
+      "creditRating": "Scheduled SFB",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Matches standard retail FD slab rates (6–120 months)",
+      "savingsRate": {
+        "baseRate": 3.5,
+        "maxRate": 7,
+        "notes": "Slab-based savings interest"
+      },
+      "prematurePenalty": "1.00% after 6m; Nil after 6m? Check terms",
+      "seniorBonus": "+0.50% (60+) across domestic tenures",
+      "specialOfferings": [
+        {
+          "name": "Ujjivan Peak Callable FD (3Y1D–3Y6M)",
+          "tenure": "3Y 1D – 3.5Y",
+          "generalRate": 8.2,
+          "seniorRate": 8.7,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Highest DICGC-insured callable FD slab scraped live"
+        },
+        {
+          "name": "Ujjivan Platina FD (Non-Callable)",
+          "tenure": "3Y 1D – 3.5Y",
+          "generalRate": 8.3,
+          "seniorRate": 8.8,
+          "minAmount": "₹15 Lakh",
+          "callable": false,
+          "highlights": "+10 bps over regular callable retail rate"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 days to 29 days",
+          "minDays": 7,
+          "maxDays": 29,
+          "generalRate": 3.5,
+          "seniorRate": 4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "30 days to 89 days",
+          "minDays": 30,
+          "maxDays": 89,
+          "generalRate": 4.15,
+          "seniorRate": 4.65,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "90 days to 179 days",
+          "minDays": 90,
+          "maxDays": 179,
+          "generalRate": 4.65,
+          "seniorRate": 5.15,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "180 days",
+          "minDays": 180,
+          "maxDays": 180,
+          "generalRate": 6,
+          "seniorRate": 6.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "6 months to < 1 year",
+          "minDays": 183,
+          "maxDays": 365,
+          "generalRate": 5.5,
+          "seniorRate": 6,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 Year to < 2 years",
+          "minDays": 365,
+          "maxDays": 730,
+          "generalRate": 7.25,
+          "seniorRate": 7.75,
+          "superSeniorRate": null,
+          "nonCallableRate": 7.35,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2 Years",
+          "minDays": 730,
+          "maxDays": 730,
+          "generalRate": 7.55,
+          "seniorRate": 8.05,
+          "superSeniorRate": null,
+          "nonCallableRate": 7.65,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2 Year 1 day - 3 Year",
+          "minDays": 731,
+          "maxDays": 1095,
+          "generalRate": 7.25,
+          "seniorRate": 7.75,
+          "superSeniorRate": null,
+          "nonCallableRate": 7.35,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 Year 1 Day – 3 year 6 months",
+          "minDays": 1096,
+          "maxDays": 1278,
+          "generalRate": 8.2,
+          "seniorRate": 8.7,
+          "superSeniorRate": null,
+          "nonCallableRate": 8.3,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": ">3 Year 6 months- 5 Years",
+          "minDays": 1278,
+          "maxDays": 1825,
+          "generalRate": 7.2,
+          "seniorRate": 7.7,
+          "superSeniorRate": null,
+          "nonCallableRate": 7.3,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "5 years 1 day",
+          "minDays": 1826,
+          "maxDays": 1826,
+          "generalRate": 7.3,
+          "seniorRate": 7.8,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "5 Years 2 Days - 10 Years",
+          "minDays": 1827,
+          "maxDays": 3650,
+          "generalRate": 6.5,
+          "seniorRate": 7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live",
+        "method": "ujjivan-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:54.899Z",
+        "lastSuccessAt": "2026-12-22T17:41:54.899Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 7,
+        "rowsParsed": 12,
+        "durationMs": 797,
+        "bytes": 521129,
+        "sha256": "919ff99634eabf01",
+        "note": "Parsed 12 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "suryoday",
+      "name": "Suryoday Small Finance Bank",
+      "shortName": "Suryoday SFB",
+      "category": "SFB",
+      "officialUrl": "https://suryoday.bank.in/personal/deposits/fixed-deposits/",
+      "safetyLabel": "DICGC ₹5L • SFB",
+      "dicgcInsured": true,
+      "creditRating": "Scheduled SFB",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Matches domestic retail FD rates",
+      "savingsRate": {
+        "baseRate": 2.5,
+        "maxRate": 6.5,
+        "notes": "2.50% ≤₹1L; 5.75% ₹5L–₹10L; 6.50% ₹10L–₹30L"
+      },
+      "prematurePenalty": "1.00% on premature withdrawal",
+      "seniorBonus": "+0.25%–0.50% (60+)",
+      "specialOfferings": [
+        {
+          "name": "Suryoday Peak & Tax Saver FD",
+          "tenure": "5 Years",
+          "generalRate": 8.25,
+          "seniorRate": 8.5,
+          "minAmount": "₹1,000",
+          "callable": false,
+          "highlights": "Live official rate: 8.25% general / 8.50% senior citizens"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7–45 Days",
+          "minDays": 7,
+          "maxDays": 45,
+          "generalRate": 4,
+          "seniorRate": 4.5
+        },
+        {
+          "tenureLabel": "46–90 Days",
+          "minDays": 46,
+          "maxDays": 90,
+          "generalRate": 4.5,
+          "seniorRate": 5
+        },
+        {
+          "tenureLabel": "91–180 Days",
+          "minDays": 91,
+          "maxDays": 180,
+          "generalRate": 5,
+          "seniorRate": 5.5
+        },
+        {
+          "tenureLabel": "181 Days to <1 Year",
+          "minDays": 181,
+          "maxDays": 364,
+          "generalRate": 6.25,
+          "seniorRate": 6.75
+        },
+        {
+          "tenureLabel": "1 Year",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 7.1,
+          "seniorRate": 7.6
+        },
+        {
+          "tenureLabel": "1Y 1D to 2Y",
+          "minDays": 366,
+          "maxDays": 730,
+          "generalRate": 7.6,
+          "seniorRate": 8.1
+        },
+        {
+          "tenureLabel": "Peak Domestic FD (Live Headline)",
+          "minDays": 731,
+          "maxDays": 1095,
+          "generalRate": 8.25,
+          "seniorRate": 8.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "3Y 1D to 5Y",
+          "minDays": 1096,
+          "maxDays": 1825,
+          "generalRate": 7.5,
+          "seniorRate": 8
+        },
+        {
+          "tenureLabel": "Tax Saver Fixed Deposit (5 Years)",
+          "minDays": 1825,
+          "maxDays": 1825,
+          "generalRate": 8.25,
+          "seniorRate": 8.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "5Y 1D to 10Y",
+          "minDays": 1826,
+          "maxDays": 3650,
+          "generalRate": 7,
+          "seniorRate": 7.5
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live",
+        "method": "suryoday-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:55.056Z",
+        "lastSuccessAt": "2026-12-22T17:41:55.056Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 1,
+        "rowsParsed": 10,
+        "durationMs": 1360,
+        "bytes": 289488,
+        "sha256": "a03e6099aee62b74",
+        "note": "Parsed 2 live peak slabs from official HTML (+8 baseline tenures)"
+      }
+    },
+    {
+      "id": "au",
+      "name": "AU Small Finance Bank",
+      "shortName": "AU SFB",
+      "category": "SFB",
+      "officialUrl": "https://www.au.bank.in/interest-rates/fixed-deposit-interest-rates",
+      "safetyLabel": "DICGC ₹5L • SFB",
+      "dicgcInsured": true,
+      "creditRating": "AA Rated Scheduled SFB",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Matches AU retail FD card rates (w.e.f. 16 Dec 2026)",
+      "savingsRate": {
+        "baseRate": 3,
+        "maxRate": 6.75,
+        "notes": "Monthly interest payout on savings"
+      },
+      "prematurePenalty": "1.00% on premature withdrawal",
+      "seniorBonus": "+0.50% (60+)",
+      "specialOfferings": [
+        {
+          "name": "AU 12M 1D – 24M Peak FD",
+          "tenure": "12–24 Months",
+          "generalRate": 7.25,
+          "seniorRate": 7.75,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "7.45% annualized yield for general; w.e.f. 16 Dec 2026"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 Days to 1 Month 15 Days",
+          "minDays": 7,
+          "maxDays": 45,
+          "generalRate": 3.5,
+          "seniorRate": 4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 Month 16 Days to 3 Months",
+          "minDays": 46,
+          "maxDays": 91,
+          "generalRate": 4.75,
+          "seniorRate": 5.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 Months 1 Day to 6 Months",
+          "minDays": 92,
+          "maxDays": 183,
+          "generalRate": 5.25,
+          "seniorRate": 5.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "6 Months 1 Day to 12 Months",
+          "minDays": 184,
+          "maxDays": 365,
+          "generalRate": 6.35,
+          "seniorRate": 6.85,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "12 Months 1 Day to 15 Months",
+          "minDays": 366,
+          "maxDays": 457,
+          "generalRate": 7.1,
+          "seniorRate": 7.6,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "15 Months 1 Day to 18 Months",
+          "minDays": 458,
+          "maxDays": 548,
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "18 Months 1 Day to 24 Months",
+          "minDays": 549,
+          "maxDays": 731,
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "24 Months 1 Day to 30 Months",
+          "minDays": 732,
+          "maxDays": 913,
+          "generalRate": 7.1,
+          "seniorRate": 7.6,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "30 Months 1 Day to 36 Months",
+          "minDays": 914,
+          "maxDays": 1096,
+          "generalRate": 7.4,
+          "seniorRate": 7.9,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "36 Months 1 Day to 45 Months",
+          "minDays": 1097,
+          "maxDays": 1370,
+          "generalRate": 7,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "45 Months 1 Day to less than 60 Months",
+          "minDays": 1371,
+          "maxDays": 1826,
+          "generalRate": 6.75,
+          "seniorRate": 7.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "60 Months to 120 Months",
+          "minDays": 1826,
+          "maxDays": 3653,
+          "generalRate": 6.75,
+          "seniorRate": 7.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live-secondary",
+        "method": "bankbazaar-au-v1",
+        "sourceLabel": "BankBazaar",
+        "sourceUrl": "https://www.bankbazaar.com/fixed-deposit/au-small-finance-bank-fixed-deposit-rate.html",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:55.158Z",
+        "lastSuccessAt": "2026-12-22T17:41:55.158Z",
+        "officialHttpStatus": 403,
+        "sourceHttpStatus": 200,
+        "tablesFound": 3,
+        "rowsParsed": 12,
+        "durationMs": 221,
+        "bytes": 217489,
+        "sha256": "8c2a0c1a4e00441e",
+        "note": "Official site unavailable (Official server returned HTTP 403) — live parsed 12 slabs from BankBazaar"
+      }
+    },
+    {
+      "id": "equitas",
+      "name": "Equitas Small Finance Bank",
+      "shortName": "Equitas SFB",
+      "category": "SFB",
+      "officialUrl": "https://equitas.bank.in/personal-banking/save/fixed-deposits/fixed-deposit/",
+      "safetyLabel": "DICGC ₹5L • SFB",
+      "dicgcInsured": true,
+      "creditRating": "Scheduled SFB",
+      "minFdAmount": "₹1,000",
+      "rdNote": "Matches retail FD slabs",
+      "savingsRate": {
+        "baseRate": 3,
+        "maxRate": 7,
+        "notes": "Slab-based savings interest"
+      },
+      "prematurePenalty": "1.00% on premature withdrawal",
+      "seniorBonus": "+0.50% (60+)",
+      "specialOfferings": [
+        {
+          "name": "Equitas Maxima FD (3Y 1D)",
+          "tenure": "3 Years 1 Day",
+          "generalRate": 8.25,
+          "seniorRate": 8.75,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Live official rate from Equitas JSON-LD schedule"
+        },
+        {
+          "name": "Equitas 888 Days Special FD",
+          "tenure": "888 Days",
+          "generalRate": 7.9,
+          "seniorRate": 8.4,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Signature high-yield medium-term SFB deposit"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "7 - 14 days",
+          "minDays": 7,
+          "maxDays": 14,
+          "generalRate": 3.5,
+          "seniorRate": 4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "15 - 29 days",
+          "minDays": 15,
+          "maxDays": 29,
+          "generalRate": 3.5,
+          "seniorRate": 4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "30 - 45 days",
+          "minDays": 30,
+          "maxDays": 45,
+          "generalRate": 4,
+          "seniorRate": 4.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "46 - 62 days",
+          "minDays": 46,
+          "maxDays": 62,
+          "generalRate": 4.75,
+          "seniorRate": 5.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "63 - 90 days",
+          "minDays": 63,
+          "maxDays": 90,
+          "generalRate": 4.75,
+          "seniorRate": 5.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "91 - 120 days",
+          "minDays": 91,
+          "maxDays": 120,
+          "generalRate": 5.25,
+          "seniorRate": 5.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "121 - 180 days",
+          "minDays": 121,
+          "maxDays": 180,
+          "generalRate": 5.25,
+          "seniorRate": 5.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "181 - 210 days",
+          "minDays": 181,
+          "maxDays": 210,
+          "generalRate": 6.5,
+          "seniorRate": 7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "211 - 270 days",
+          "minDays": 211,
+          "maxDays": 270,
+          "generalRate": 6.5,
+          "seniorRate": 7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "271 - 364 days",
+          "minDays": 271,
+          "maxDays": 364,
+          "generalRate": 6.5,
+          "seniorRate": 7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "1 year to 443 days",
+          "minDays": 365,
+          "maxDays": 443,
+          "generalRate": 7.25,
+          "seniorRate": 7.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "444 days",
+          "minDays": 444,
+          "maxDays": 444,
+          "generalRate": 7.25,
+          "seniorRate": 7.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "445 days to 18 months",
+          "minDays": 445,
+          "maxDays": 548,
+          "generalRate": 7.25,
+          "seniorRate": 7.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "18 months 1 day to 2 years",
+          "minDays": 549,
+          "maxDays": 730,
+          "generalRate": 7.25,
+          "seniorRate": 7.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2 years 1 day 776 days",
+          "minDays": 1507,
+          "maxDays": 1507,
+          "generalRate": 7.25,
+          "seniorRate": 7.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "777 Days",
+          "minDays": 777,
+          "maxDays": 777,
+          "generalRate": 7.25,
+          "seniorRate": 7.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "778 days to 887 days",
+          "minDays": 778,
+          "maxDays": 887,
+          "generalRate": 7.25,
+          "seniorRate": 7.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "888 days",
+          "minDays": 888,
+          "maxDays": 888,
+          "generalRate": 7.9,
+          "seniorRate": 8.4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "889 days to 3 years",
+          "minDays": 889,
+          "maxDays": 1095,
+          "generalRate": 7.25,
+          "seniorRate": 7.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 years 1 day (36 months 1 day)",
+          "minDays": 1096,
+          "maxDays": 1096,
+          "generalRate": 7.15,
+          "seniorRate": 7.65,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 years 1 day (36 months 1 day) (Maxima FD Only)",
+          "minDays": 1096,
+          "maxDays": 1096,
+          "generalRate": 8.25,
+          "seniorRate": 8.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "3 years 2 days to 4 years",
+          "minDays": 1097,
+          "maxDays": 1460,
+          "generalRate": 7.15,
+          "seniorRate": 7.65,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "4 years 1 day to 5 years",
+          "minDays": 1461,
+          "maxDays": 1825,
+          "generalRate": 7.15,
+          "seniorRate": 7.65,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "5 years 1 day to 10 years",
+          "minDays": 1826,
+          "maxDays": 3650,
+          "generalRate": 7.15,
+          "seniorRate": 7.65,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live",
+        "method": "equitas-jsonld-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:55.344Z",
+        "lastSuccessAt": "2026-12-22T17:41:55.344Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 0,
+        "rowsParsed": 24,
+        "durationMs": 993,
+        "bytes": 344873,
+        "sha256": "5aff119ed31f1952",
+        "note": "Parsed 24 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "bajaj",
+      "name": "Bajaj Finance",
+      "shortName": "Bajaj Fin",
+      "category": "NBFC",
+      "officialUrl": "https://www.bajajfinserv.in/investments/fixed-deposit-interest-rates",
+      "safetyLabel": "CRISIL AAA • ICRA AAA",
+      "dicgcInsured": false,
+      "creditRating": "CRISIL AAA / ICRA AAA",
+      "minFdAmount": "₹15,000",
+      "rdNote": "Systematic Deposit Plan (SDP) from ₹5,000/month — each deposit earns card FD rate",
+      "savingsRate": null,
+      "prematurePenalty": "3M lock-in; no interest 3–6m; 2–3% deduction after 6m",
+      "seniorBonus": "+0.40% p.a. (60+) across 12–60 month tenures",
+      "specialOfferings": [
+        {
+          "name": "Bajaj Finance 31–60M Cumulative FD",
+          "tenure": "31–60 Months",
+          "generalRate": 8.1,
+          "seniorRate": 8.5,
+          "minAmount": "₹15,000",
+          "callable": true,
+          "highlights": "AAA-rated NBFC FD with monthly/quarterly/annual payout options"
+        },
+        {
+          "name": "Bajaj Systematic Deposit Plan (SDP)",
+          "tenure": "12–60 Months",
+          "generalRate": 8.1,
+          "seniorRate": 8.5,
+          "minAmount": "₹5,000 / mo",
+          "callable": true,
+          "highlights": "RD-style monthly savings locked at prevailing FD rate"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "12 - 17 Months",
+          "minDays": 365,
+          "maxDays": 517,
+          "generalRate": 7.1,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "18 - 30 Months",
+          "minDays": 548,
+          "maxDays": 913,
+          "generalRate": 7.35,
+          "seniorRate": 7.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "31 – 60 Months",
+          "minDays": 944,
+          "maxDays": 1826,
+          "generalRate": 8.1,
+          "seniorRate": 8.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live",
+        "method": "bajaj-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:55.382Z",
+        "lastSuccessAt": "2026-12-22T17:41:55.382Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 3,
+        "rowsParsed": 3,
+        "durationMs": 237,
+        "bytes": 606363,
+        "sha256": "121e364f5c51de66",
+        "note": "Parsed 3 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "sundaram",
+      "name": "Sundaram Finance",
+      "shortName": "Sundaram",
+      "category": "NBFC",
+      "officialUrl": "https://sundaramfinance.in/deposits",
+      "safetyLabel": "CRISIL AAA • ICRA AAA",
+      "dicgcInsured": false,
+      "creditRating": "CRISIL AAA / ICRA AAA",
+      "minFdAmount": "₹10,000",
+      "rdNote": "No standard RD; cumulative & quarterly/monthly FDs from ₹10,000",
+      "savingsRate": null,
+      "prematurePenalty": "3M lock-in; RBI NBFC norms apply",
+      "seniorBonus": "+0.50% p.a. (60+) across 12/24/36M tenures",
+      "specialOfferings": [
+        {
+          "name": "Sundaram 36M Senior Cumulative FD",
+          "tenure": "36 Months",
+          "generalRate": 8,
+          "seniorRate": 8.5,
+          "minAmount": "₹10,000",
+          "callable": true,
+          "highlights": "Effective cumulative yield 9.24% p.a. for senior citizens (3Y)"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "12 Months",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 7.5,
+          "seniorRate": 8,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "24 Months",
+          "minDays": 731,
+          "maxDays": 731,
+          "generalRate": 7.75,
+          "seniorRate": 8.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "36 Months",
+          "minDays": 1096,
+          "maxDays": 1096,
+          "generalRate": 8,
+          "seniorRate": 8.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live",
+        "method": "sundaram-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:55.433Z",
+        "lastSuccessAt": "2026-12-22T17:41:55.433Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 37,
+        "rowsParsed": 3,
+        "durationMs": 1097,
+        "bytes": 627972,
+        "sha256": "c709701e8b78f13b",
+        "note": "Parsed 3 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "mahindra",
+      "name": "Mahindra Finance",
+      "shortName": "Mahindra Fin",
+      "category": "NBFC",
+      "officialUrl": "https://www.mahindrafinance.com/investment/fixed-deposit/interest-rates",
+      "safetyLabel": "CRISIL AAA/Stable",
+      "dicgcInsured": false,
+      "creditRating": "CRISIL AAA/Stable",
+      "minFdAmount": "₹5,000",
+      "rdNote": "Dhanvriddhi / Samruddhi periodic deposit plans available",
+      "savingsRate": null,
+      "prematurePenalty": "3M lock-in; RBI NBFC rules apply",
+      "seniorBonus": "+0.25% p.a. (60+) additional online/senior incentive",
+      "specialOfferings": [
+        {
+          "name": "Mahindra Samruddhi 36M Cumulative",
+          "tenure": "36 Months",
+          "generalRate": 8.15,
+          "seniorRate": 8.4,
+          "minAmount": "₹5,000",
+          "callable": true,
+          "highlights": "AAA-rated NBFC deposit with low ₹5,000 minimum ticket"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "12 Months",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 7.15,
+          "seniorRate": 7.4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "18 Months",
+          "minDays": 548,
+          "maxDays": 548,
+          "generalRate": 7.4,
+          "seniorRate": 7.65,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "24 Months",
+          "minDays": 731,
+          "maxDays": 731,
+          "generalRate": 7.4,
+          "seniorRate": 7.65,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "30 Months",
+          "minDays": 913,
+          "maxDays": 913,
+          "generalRate": 7.4,
+          "seniorRate": 7.65,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "36 Months",
+          "minDays": 1096,
+          "maxDays": 1096,
+          "generalRate": 8.15,
+          "seniorRate": 8.4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "42 Months",
+          "minDays": 1278,
+          "maxDays": 1278,
+          "generalRate": 8.15,
+          "seniorRate": 8.4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "48 Months",
+          "minDays": 1461,
+          "maxDays": 1461,
+          "generalRate": 8.15,
+          "seniorRate": 8.4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "60 Months",
+          "minDays": 1826,
+          "maxDays": 1826,
+          "generalRate": 8.15,
+          "seniorRate": 8.4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live",
+        "method": "mahindra-html-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:55.516Z",
+        "lastSuccessAt": "2026-12-22T17:41:55.516Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 1,
+        "rowsParsed": 8,
+        "durationMs": 2225,
+        "bytes": 498436,
+        "sha256": "542e5fba72b39c64",
+        "note": "Parsed 8 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "shriram",
+      "name": "Shriram Finance",
+      "shortName": "Shriram Fin",
+      "category": "NBFC",
+      "officialUrl": "https://www.shriramfinance.in/fixed-deposit-interest-rates",
+      "safetyLabel": "CARE/CRISIL/ICRA AAA",
+      "dicgcInsured": false,
+      "creditRating": "AAA/Stable (All 4 Agencies)",
+      "minFdAmount": "₹5,000",
+      "rdNote": "Fixed Investment Plan (FIP) up to 8.30% p.a. (RD equivalent)",
+      "savingsRate": null,
+      "prematurePenalty": "3M lock-in; RBI NBFC rules apply",
+      "seniorBonus": "+0.50% Senior (60+) + 0.05% Women + 0.15% Renewal Bonus",
+      "specialOfferings": [
+        {
+          "name": "Shriram Unnati Cumulative FD",
+          "tenure": "36–60 Months",
+          "generalRate": 8.25,
+          "seniorRate": 8.75,
+          "minAmount": "₹5,000",
+          "callable": true,
+          "highlights": "Up to 8.80% p.a. for Senior Women (+0.50% Senior +0.05% Women); w.e.f. 15 Dec 2026"
+        },
+        {
+          "name": "Shriram Fixed Investment Plan (FIP)",
+          "tenure": "12–60 Months",
+          "generalRate": 7.8,
+          "seniorRate": 8.3,
+          "minAmount": "₹1,000 / mo",
+          "callable": true,
+          "highlights": "Monthly systematic savings plan with AAA rating"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "1 year",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 7.25,
+          "seniorRate": 7.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2 years",
+          "minDays": 730,
+          "maxDays": 730,
+          "generalRate": 7.75,
+          "seniorRate": 8.25,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 years",
+          "minDays": 1095,
+          "maxDays": 1095,
+          "generalRate": 8.25,
+          "seniorRate": 8.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "4 years",
+          "minDays": 1460,
+          "maxDays": 1460,
+          "generalRate": 8.25,
+          "seniorRate": 8.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "5 years",
+          "minDays": 1825,
+          "maxDays": 1825,
+          "generalRate": 8.25,
+          "seniorRate": 8.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live-secondary",
+        "method": "paisabazaar-shriram-v1",
+        "sourceLabel": "Paisabazaar",
+        "sourceUrl": "https://www.paisabazaar.com/fixed-deposit/corporate-fixed-deposit/",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:55.622Z",
+        "lastSuccessAt": "2026-12-22T17:41:55.622Z",
+        "officialHttpStatus": 200,
+        "sourceHttpStatus": 200,
+        "tablesFound": 10,
+        "rowsParsed": 5,
+        "durationMs": 405,
+        "bytes": 531819,
+        "sha256": "bc26dc29c4824a55",
+        "note": "Official site unavailable (Official page is JS-rendered (SPA) — no static HTML rate tables in initial response) — live parsed 5 slabs from Paisabazaar"
+      }
+    },
+    {
+      "id": "pnbhousing",
+      "name": "PNB Housing Finance",
+      "shortName": "PNB HFC",
+      "category": "NBFC",
+      "officialUrl": "https://www.pnbhousing.com/fixed-deposit/interests-rates",
+      "safetyLabel": "CRISIL AAA/Positive",
+      "dicgcInsured": false,
+      "creditRating": "CRISIL AAA / Positive",
+      "minFdAmount": "₹10,000",
+      "rdNote": "Public Deposit only (cumulative & non-cumulative)",
+      "savingsRate": null,
+      "prematurePenalty": "3M lock-in; NHB HFC guidelines",
+      "seniorBonus": "+0.25%–0.30% p.a. on deposits up to ₹1 Cr",
+      "specialOfferings": [
+        {
+          "name": "PNB Housing 60M Cumulative Deposit",
+          "tenure": "60 Months",
+          "generalRate": 7.7,
+          "seniorRate": 8,
+          "minAmount": "₹10,000",
+          "callable": true,
+          "highlights": "Loan up to 75% available; CRISIL AAA/Positive"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "1 year",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 7.1,
+          "seniorRate": 7.35,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2 years",
+          "minDays": 730,
+          "maxDays": 730,
+          "generalRate": 7.3,
+          "seniorRate": 7.55,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 years",
+          "minDays": 1095,
+          "maxDays": 1095,
+          "generalRate": 7.6,
+          "seniorRate": 7.85,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "4 years",
+          "minDays": 1460,
+          "maxDays": 1460,
+          "generalRate": 7.6,
+          "seniorRate": 7.85,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "5 years",
+          "minDays": 1825,
+          "maxDays": 1825,
+          "generalRate": 7.7,
+          "seniorRate": 7.95,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live-secondary",
+        "method": "paisabazaar-pnbhfc-v1",
+        "sourceLabel": "Paisabazaar",
+        "sourceUrl": "https://www.paisabazaar.com/fixed-deposit/corporate-fixed-deposit/",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:55.699Z",
+        "lastSuccessAt": "2026-12-22T17:41:55.699Z",
+        "officialHttpStatus": 406,
+        "sourceHttpStatus": 200,
+        "tablesFound": 10,
+        "rowsParsed": 5,
+        "durationMs": 430,
+        "bytes": 531819,
+        "sha256": "958a758c988043bb",
+        "note": "Official site unavailable (Official server returned HTTP 406) — live parsed 5 slabs from Paisabazaar"
+      }
+    },
+    {
+      "id": "lichfl",
+      "name": "LIC Housing Finance",
+      "shortName": "LIC HFL",
+      "category": "NBFC",
+      "officialUrl": "https://www.lichousing.com/sanchay-public-deposit",
+      "safetyLabel": "CRISIL AAA • HFC",
+      "dicgcInsured": false,
+      "creditRating": "CRISIL AAA / Stable",
+      "minFdAmount": "₹20,000",
+      "rdNote": "Sanchay Public Deposit (cumulative & non-cumulative)",
+      "savingsRate": null,
+      "prematurePenalty": "3M lock-in; NHB guidelines",
+      "seniorBonus": "+0.25% p.a. (60+)",
+      "specialOfferings": [
+        {
+          "name": "LIC HFL Sanchay Public Deposit",
+          "tenure": "36–60 Months",
+          "generalRate": 7.95,
+          "seniorRate": 8.2,
+          "minAmount": "₹20,000",
+          "callable": true,
+          "highlights": "Live official rate from LIC HFL Sanchay cumulative table; +0.25% senior bonus"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "1 Year",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 7.05,
+          "seniorRate": 7.3,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "2 Year",
+          "minDays": 730,
+          "maxDays": 730,
+          "generalRate": 7.45,
+          "seniorRate": 7.7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "3 Year",
+          "minDays": 1095,
+          "maxDays": 1095,
+          "generalRate": 7.95,
+          "seniorRate": 8.2,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "5 Year",
+          "minDays": 1825,
+          "maxDays": 1825,
+          "generalRate": 7.95,
+          "seniorRate": 8.2,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live",
+        "method": "lichfl-rsc-table-v1",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:56.031Z",
+        "lastSuccessAt": "2026-12-22T17:41:56.031Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 0,
+        "rowsParsed": 4,
+        "durationMs": 817,
+        "bytes": 209463,
+        "sha256": "c7f783b3aac4c80c",
+        "note": "Parsed 4 live rate slabs directly from official HTML"
+      }
+    },
+    {
+      "id": "indiapost",
+      "name": "India Post (Small Savings)",
+      "shortName": "Post Office",
+      "category": "Govt",
+      "officialUrl": "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=132",
+      "safetyLabel": "100% Sovereign GoI",
+      "dicgcInsured": true,
+      "creditRating": "Sovereign Guarantee (MoF)",
+      "minFdAmount": "₹1,000",
+      "rdNote": "5-Year Post Office RD: 6.70% p.a. (quarterly compounding, min ₹100/mo)",
+      "savingsRate": {
+        "baseRate": 4,
+        "maxRate": 4,
+        "notes": "POSA 4.00% p.a. (Oct–Dec 2026 quarter, ₹10k interest exempt u/s 80TTA)"
+      },
+      "prematurePenalty": "Not allowed before 6m; SB rate if closed 6–12m",
+      "seniorBonus": "Dedicated SCSS scheme at 8.20% p.a. (up to ₹30L, quarterly payout)",
+      "specialOfferings": [
+        {
+          "name": "Senior Citizen Savings Scheme (SCSS)",
+          "tenure": "5 Years (+3Y ext)",
+          "generalRate": null,
+          "seniorRate": 8.2,
+          "minAmount": "₹1,000 (max ₹30L)",
+          "callable": true,
+          "highlights": "Sovereign 8.20% p.a., quarterly payout, Sec 80C eligible"
+        },
+        {
+          "name": "Sukanya Samriddhi Yojana (SSY)",
+          "tenure": "21 Years (15Y dep)",
+          "generalRate": 8.2,
+          "seniorRate": null,
+          "minAmount": "₹250 / yr",
+          "callable": false,
+          "highlights": "EEE tax-exempt Sovereign scheme for girl child"
+        },
+        {
+          "name": "National Savings Certificate (NSC VIII)",
+          "tenure": "5 Years",
+          "generalRate": 7.7,
+          "seniorRate": 7.7,
+          "minAmount": "₹1,000",
+          "callable": false,
+          "highlights": "Annual compounding, Sec 80C eligible"
+        },
+        {
+          "name": "Kisan Vikas Patra (KVP)",
+          "tenure": "115 Months (Doubles)",
+          "generalRate": 7.5,
+          "seniorRate": 7.5,
+          "minAmount": "₹1,000",
+          "callable": true,
+          "highlights": "Doubles principal in 115 months with sovereign safety"
+        },
+        {
+          "name": "Post Office Monthly Income Scheme (POMIS)",
+          "tenure": "5 Years",
+          "generalRate": 7.4,
+          "seniorRate": 7.4,
+          "minAmount": "₹1,000 (max ₹9L/₹15L)",
+          "callable": true,
+          "highlights": "Guaranteed monthly payout for steady income"
+        },
+        {
+          "name": "Public Provident Fund (PPF)",
+          "tenure": "15 Years",
+          "generalRate": 7.1,
+          "seniorRate": 7.1,
+          "minAmount": "₹500 / yr",
+          "callable": false,
+          "highlights": "EEE tax-exempt Sovereign retirement corpus builder"
+        }
+      ],
+      "fdSlabs": [
+        {
+          "tenureLabel": "Senior Citizen Savings Scheme (SCSS) (5 Years)",
+          "minDays": 1825,
+          "maxDays": 1825,
+          "generalRate": null,
+          "seniorRate": 8.2,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "Sukanya Samriddhi Yojana (SSY) (21 Years)",
+          "minDays": 7665,
+          "maxDays": 7665,
+          "generalRate": 8.2,
+          "seniorRate": 8.2,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "National Savings Certificate (NSC) (5 Years)",
+          "minDays": 1825,
+          "maxDays": 1825,
+          "generalRate": 7.7,
+          "seniorRate": 7.7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "Post Office Time Deposit (5 Years)",
+          "minDays": 1825,
+          "maxDays": 1825,
+          "generalRate": 7.5,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "Kisan Vikas Patra (KVP) (9 Yrs 7 Mo)",
+          "minDays": 3498,
+          "maxDays": 3498,
+          "generalRate": 7.5,
+          "seniorRate": 7.5,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "Monthly Income Scheme (MIS) (5 Years)",
+          "minDays": 1825,
+          "maxDays": 1825,
+          "generalRate": 7.4,
+          "seniorRate": 7.4,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "Post Office Time Deposit (3 Years)",
+          "minDays": 1095,
+          "maxDays": 1095,
+          "generalRate": 7.1,
+          "seniorRate": 7.1,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Public Provident Fund (PPF) (15 Years)",
+          "minDays": 5475,
+          "maxDays": 5475,
+          "generalRate": 7.1,
+          "seniorRate": 7.1,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        },
+        {
+          "tenureLabel": "Post Office Time Deposit (2 Years)",
+          "minDays": 730,
+          "maxDays": 730,
+          "generalRate": 7,
+          "seniorRate": 7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Post Office Time Deposit (1 Year)",
+          "minDays": 365,
+          "maxDays": 365,
+          "generalRate": 6.9,
+          "seniorRate": 6.9,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Post Office RD (5 Years)",
+          "minDays": 1825,
+          "maxDays": 1825,
+          "generalRate": 6.7,
+          "seniorRate": 6.7,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": true
+        }
+      ],
+      "effectiveDate": null,
+      "scrapeMeta": {
+        "status": "live-secondary",
+        "method": "ratescan-indiapost-v1",
+        "sourceLabel": "RateScan.in",
+        "sourceUrl": "https://ratescan.in/post-office-savings-schemes/",
+        "aiUsed": false,
+        "lastAttemptedAt": "2026-12-22T17:41:56.132Z",
+        "lastSuccessAt": "2026-12-22T17:41:56.132Z",
+        "officialHttpStatus": null,
+        "sourceHttpStatus": 200,
+        "tablesFound": 2,
+        "rowsParsed": 11,
+        "durationMs": 395,
+        "bytes": 89190,
+        "sha256": "7e99278e601486fe",
+        "note": "Official site unavailable (fetch failed) — live parsed 11 slabs from RateScan.in"
+      }
+    }
+  ]
+}

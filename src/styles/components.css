@@ -1603,7 +1603,7 @@
   color: var(--ink-primary);
   font-size: var(--text-xs);
   font-weight: 700;
-  font-family: 'Hind Siliguri', var(--font-mono);
+  font-family: 'Noto Sans Bengali', 'Hind Siliguri', var(--font-mono);
   transition: all var(--t-fast) var(--ease-out);
   white-space: nowrap;
 }

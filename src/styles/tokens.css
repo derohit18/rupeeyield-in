@@ -1,61 +1,99 @@
 /* ==========================================================================
-   RupeeYield Design System — 2027 Editorial Utility Tokens
-   Direction: Quiet warm-neutral canvas, tactile grain, grown-up glass,
-              squirclemorphic geometry, ONE signal accent (Emerald-Teal).
+   RupeeYield Design System — Minimalist Indian Tricolor Tokens (2027)
+   Direction: Crisp ivory-white canvas, restrained Kesariya (Saffron),
+              deep India Green, and authoritative Ashoka Navy — zero clutter.
    ========================================================================== */
 
 :root {
-  /* Surfaces */
-  --bg-canvas: #F5F4F0;
-  --bg-surface: #FFFFFF;
-  --bg-surface-muted: #ECEAE3;
-  --bg-surface-elevated: rgba(255, 255, 255, 0.86);
-  --bg-glass: rgba(245, 244, 240, 0.94);
-  --bg-glass-strong: rgba(255, 255, 255, 0.92);
+  /* ── Core Indian Tricolor Brand Tokens ──────────────────────────────────── */
+  --tricolor-saffron: #D46522;
+  --tricolor-saffron-hover: #BA5418;
+  --tricolor-saffron-soft: rgba(212, 101, 34, 0.09);
+  --tricolor-saffron-border: rgba(212, 101, 34, 0.28);
 
-  /* Ink & Text */
-  --ink-primary: #111318;
-  --ink-secondary: #4D525E;
-  --ink-tertiary: #6E7482;
-  --ink-inverse: #F7F6F2;
+  --tricolor-white: #FFFFFF;
+
+  --tricolor-green: #137538;
+  --tricolor-green-hover: #0E5C2C;
+  --tricolor-green-bright: #198C44;
+  --tricolor-green-soft: rgba(19, 117, 56, 0.085);
+  --tricolor-green-strong: rgba(19, 117, 56, 0.15);
+  --tricolor-green-border: rgba(19, 117, 56, 0.26);
+  --tricolor-green-tint: rgba(19, 117, 56, 0.035);
+
+  --tricolor-navy: #0B2D6B;
+  --tricolor-navy-hover: #082252;
+  --tricolor-navy-soft: rgba(11, 45, 107, 0.085);
+  --tricolor-navy-border: rgba(11, 45, 107, 0.22);
+  --navy-solid: #0B2D6B;
+  --navy-solid-ink: #FFFFFF;
+
+  /* Minimalist hairline tricolor ribbon (Saffron · White · Green) */
+  --tricolor-ribbon: linear-gradient(
+    90deg,
+    var(--tricolor-saffron) 0%,
+    var(--tricolor-saffron) 33.33%,
+    #F3F4F6 33.33%,
+    #F3F4F6 66.66%,
+    var(--tricolor-green) 66.66%,
+    var(--tricolor-green) 100%
+  );
+
+  /* Surfaces (Ivory-White Canvas) */
+  --bg-canvas: #F8F8F5;
+  --bg-surface: #FFFFFF;
+  --bg-surface-muted: #EFEFE9;
+  --bg-surface-elevated: rgba(255, 255, 255, 0.88);
+  --bg-glass: rgba(248, 248, 245, 0.94);
+  --bg-glass-strong: rgba(255, 255, 255, 0.94);
+
+  /* Ink & Text (Cool Ashoka-Slate) */
+  --ink-primary: #0F172A;
+  --ink-secondary: #475569;
+  --ink-tertiary: #64748B;
+  --ink-inverse: #F8F8F5;
 
   /* Hairlines & Borders */
-  --border-subtle: rgba(17, 19, 24, 0.08);
-  --border-default: rgba(17, 19, 24, 0.13);
-  --border-strong: rgba(17, 19, 24, 0.22);
-  --specular-inset: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-default: rgba(15, 23, 42, 0.13);
+  --border-strong: rgba(15, 23, 42, 0.22);
+  --specular-inset: inset 0 1px 0 rgba(255, 255, 255, 0.9);
 
-  /* Primary Signal Accent — Deep Emerald-Teal */
-  --accent: #0B6E4F;
-  --accent-hover: #085940;
-  --accent-bright: #0A8F66;
-  --accent-soft: rgba(11, 110, 79, 0.09);
-  --accent-soft-strong: rgba(11, 110, 79, 0.15);
+  /* Primary Signal Accent — Mapped to India Green */
+  --accent: var(--tricolor-green);
+  --accent-hover: var(--tricolor-green-hover);
+  --accent-bright: var(--tricolor-green-bright);
+  --accent-soft: var(--tricolor-green-soft);
+  --accent-soft-strong: var(--tricolor-green-strong);
+  --accent-border: var(--tricolor-green-border);
+  --accent-tint: var(--tricolor-green-tint);
   --accent-contrast: #FFFFFF;
 
-  /* Semantic Indicators (used sparingly) */
-  --special: #B84D14;
-  --special-soft: rgba(184, 77, 20, 0.10);
-  --sovereign: #1D4D6F;
-  --sovereign-soft: rgba(29, 77, 111, 0.10);
+  /* Semantic Indicators — Mapped to Saffron & Ashoka Navy */
+  --special: var(--tricolor-saffron);
+  --special-soft: var(--tricolor-saffron-soft);
+  --special-border: var(--tricolor-saffron-border);
+  --sovereign: var(--tricolor-navy);
+  --sovereign-soft: var(--tricolor-navy-soft);
+  --sovereign-border: var(--tricolor-navy-border);
   --warning: #9A6400;
   --warning-soft: rgba(154, 100, 0, 0.10);
-  --neutral-badge: rgba(17, 19, 24, 0.06);
+  --neutral-badge: rgba(15, 23, 42, 0.06);
   --danger: #B42318;
   --danger-soft: rgba(180, 35, 24, 0.09);
 
-  /* Category Dots (subtle editorial coding) */
-  --cat-psu: #1D4D6F;
-  --cat-private: #0B6E4F;
-  --cat-sfb: #B84D14;
+  /* Category Dots (restrained Tiranga + Ashoka palette) */
+  --cat-psu: var(--tricolor-navy);
+  --cat-private: var(--tricolor-green);
+  --cat-sfb: var(--tricolor-saffron);
   --cat-nbfc: #7A5416;
-  --cat-govt: #2A3B4C;
+  --cat-govt: #223B63;
 
   /* Depth & Shadows */
-  --shadow-xs: 0 1px 2px rgba(17, 19, 24, 0.04);
-  --shadow-sm: 0 2px 8px rgba(17, 19, 24, 0.04), 0 1px 2px rgba(17, 19, 24, 0.03);
-  --shadow-md: 0 12px 32px -8px rgba(17, 19, 24, 0.09), 0 2px 6px rgba(17, 19, 24, 0.04);
-  --shadow-lg: 0 24px 64px -16px rgba(17, 19, 24, 0.16), 0 4px 14px rgba(17, 19, 24, 0.06);
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.03);
+  --shadow-md: 0 12px 32px -8px rgba(15, 23, 42, 0.09), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 24px 64px -16px rgba(15, 23, 42, 0.16), 0 4px 14px rgba(15, 23, 42, 0.06);
 
   /* Typography */
   --font-display: 'Bricolage Grotesque', 'Hind Siliguri', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -92,48 +130,86 @@
   --t-slow: 420ms;
 
   /* Grain texture opacity */
-  --grain-opacity: 0.028;
+  --grain-opacity: 0.022;
 }
 
 [data-theme='dark'] {
-  --bg-canvas: #0D0F12;
-  --bg-surface: #15181E;
-  --bg-surface-muted: #1D2129;
-  --bg-surface-elevated: rgba(25, 29, 36, 0.88);
-  --bg-glass: rgba(13, 15, 18, 0.92);
-  --bg-glass-strong: rgba(21, 24, 30, 0.94);
+  /* ── Dark Mode Indian Tricolor Tokens ───────────────────────────────────── */
+  --tricolor-saffron: #F0944E;
+  --tricolor-saffron-hover: #F5A76B;
+  --tricolor-saffron-soft: rgba(240, 148, 78, 0.14);
+  --tricolor-saffron-border: rgba(240, 148, 78, 0.30);
 
-  --ink-primary: #F2F1EC;
-  --ink-secondary: #A9B0BC;
-  --ink-tertiary: #7D8594;
-  --ink-inverse: #0D0F12;
+  --tricolor-white: #E8ECF2;
+
+  --tricolor-green: #2CC46E;
+  --tricolor-green-hover: #42D480;
+  --tricolor-green-bright: #3AD17B;
+  --tricolor-green-soft: rgba(44, 196, 110, 0.13);
+  --tricolor-green-strong: rgba(44, 196, 110, 0.22);
+  --tricolor-green-border: rgba(44, 196, 110, 0.28);
+  --tricolor-green-tint: rgba(44, 196, 110, 0.06);
+
+  --tricolor-navy: #7CA8F2;
+  --tricolor-navy-hover: #96BAF6;
+  --tricolor-navy-soft: rgba(124, 168, 242, 0.14);
+  --tricolor-navy-border: rgba(124, 168, 242, 0.28);
+  --navy-solid: #1E448A;
+  --navy-solid-ink: #F8FAFC;
+
+  --tricolor-ribbon: linear-gradient(
+    90deg,
+    var(--tricolor-saffron) 0%,
+    var(--tricolor-saffron) 33.33%,
+    rgba(232, 236, 242, 0.85) 33.33%,
+    rgba(232, 236, 242, 0.85) 66.66%,
+    var(--tricolor-green) 66.66%,
+    var(--tricolor-green) 100%
+  );
+
+  /* Surfaces (Deep Ashoka Obsidian) */
+  --bg-canvas: #0B0E14;
+  --bg-surface: #121722;
+  --bg-surface-muted: #1A202D;
+  --bg-surface-elevated: rgba(21, 27, 38, 0.88);
+  --bg-glass: rgba(11, 14, 20, 0.92);
+  --bg-glass-strong: rgba(18, 23, 34, 0.94);
+
+  --ink-primary: #F1F5F9;
+  --ink-secondary: #A7B1C2;
+  --ink-tertiary: #7A8699;
+  --ink-inverse: #0B0E14;
 
   --border-subtle: rgba(255, 255, 255, 0.07);
   --border-default: rgba(255, 255, 255, 0.12);
   --border-strong: rgba(255, 255, 255, 0.22);
   --specular-inset: inset 0 1px 0 rgba(255, 255, 255, 0.06);
 
-  /* Signal Accent adapted for warm obsidian (zero purple!) */
-  --accent: #2EC48E;
-  --accent-hover: #42D49F;
-  --accent-bright: #3AD19B;
-  --accent-soft: rgba(46, 196, 142, 0.13);
-  --accent-soft-strong: rgba(46, 196, 142, 0.22);
-  --accent-contrast: #081A13;
+  /* Signal Accent — Mapped to Dark India Green */
+  --accent: var(--tricolor-green);
+  --accent-hover: var(--tricolor-green-hover);
+  --accent-bright: var(--tricolor-green-bright);
+  --accent-soft: var(--tricolor-green-soft);
+  --accent-soft-strong: var(--tricolor-green-strong);
+  --accent-border: var(--tricolor-green-border);
+  --accent-tint: var(--tricolor-green-tint);
+  --accent-contrast: #061A0E;
 
-  --special: #F08A4B;
-  --special-soft: rgba(240, 138, 75, 0.14);
-  --sovereign: #7AB3D9;
-  --sovereign-soft: rgba(122, 179, 217, 0.14);
+  --special: var(--tricolor-saffron);
+  --special-soft: var(--tricolor-saffron-soft);
+  --special-border: var(--tricolor-saffron-border);
+  --sovereign: var(--tricolor-navy);
+  --sovereign-soft: var(--tricolor-navy-soft);
+  --sovereign-border: var(--tricolor-navy-border);
   --warning: #E5B24C;
   --warning-soft: rgba(229, 178, 76, 0.14);
   --neutral-badge: rgba(255, 255, 255, 0.07);
   --danger: #F97066;
   --danger-soft: rgba(249, 112, 102, 0.13);
 
-  --cat-psu: #7AB3D9;
-  --cat-private: #2EC48E;
-  --cat-sfb: #F08A4B;
+  --cat-psu: var(--tricolor-navy);
+  --cat-private: var(--tricolor-green);
+  --cat-sfb: var(--tricolor-saffron);
   --cat-nbfc: #E5B24C;
   --cat-govt: #A3B8CC;
 
@@ -142,5 +218,5 @@
   --shadow-md: 0 14px 34px -8px rgba(0, 0, 0, 0.50);
   --shadow-lg: 0 28px 70px -16px rgba(0, 0, 0, 0.68);
 
-  --grain-opacity: 0.032;
+  --grain-opacity: 0.026;
 }

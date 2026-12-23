@@ -3,8 +3,8 @@ import { X } from 'lucide-react';
 import { getMatchedFdSlab, getRateForTier, formatRate } from '../utils/finance';
 import BankLogo from './BankLogo';
 
-const CURVE_COLORS = ['#0B6E4F', '#1D4D6F', '#B84D14', '#7A5416'];
-const CURVE_COLORS_DARK = ['#2EC48E', '#7AB3D9', '#F08A4B', '#E5B24C'];
+const CURVE_COLORS = ['var(--tricolor-green)', 'var(--tricolor-navy)', 'var(--tricolor-saffron)', 'var(--warning)'];
+const CURVE_COLORS_DARK = ['var(--tricolor-green)', 'var(--tricolor-navy)', 'var(--tricolor-saffron)', 'var(--warning)'];
 const COMPARE_BUCKETS = [
   { id: 'short', fallbackLabel: '7–90d' },
   { id: '6m', fallbackLabel: '6m' },

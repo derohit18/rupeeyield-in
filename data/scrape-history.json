@@ -1,5 +1,16 @@
 [
   {
+    "runId": "run-1798352295837",
+    "scope": "all",
+    "startedAt": "2026-12-27T06:17:59.270Z",
+    "completedAt": "2026-12-27T06:18:15.835Z",
+    "durationMs": 16567,
+    "liveCount": 31,
+    "fallbackCount": 1,
+    "totalSlabs": 403,
+    "changesDetected": 1
+  },
+  {
     "runId": "run-1798266464658",
     "scope": "all",
     "startedAt": "2026-12-26T06:27:28.258Z",

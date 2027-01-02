@@ -1,5 +1,16 @@
 [
   {
+    "runId": "run-1798873007453",
+    "scope": "all",
+    "startedAt": "2027-01-02T06:56:29.926Z",
+    "completedAt": "2027-01-02T06:56:47.445Z",
+    "durationMs": 17527,
+    "liveCount": 27,
+    "fallbackCount": 5,
+    "totalSlabs": 398,
+    "changesDetected": 0
+  },
+  {
     "runId": "run-1798788491157",
     "scope": "all",
     "startedAt": "2027-01-01T07:27:53.425Z",
@@ -426,17 +437,6 @@
     "liveCount": 17,
     "fallbackCount": 13,
     "totalSlabs": 324,
-    "changesDetected": 0
-  },
-  {
-    "runId": "run-1797934290163",
-    "scope": "all",
-    "startedAt": "2026-12-22T10:11:24.417Z",
-    "completedAt": "2026-12-22T10:11:30.154Z",
-    "durationMs": 5745,
-    "liveCount": 17,
-    "fallbackCount": 13,
-    "totalSlabs": 314,
     "changesDetected": 0
   }
 ]

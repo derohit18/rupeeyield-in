@@ -1,15 +1,15 @@
 {
   "schemaVersion": "2.0",
   "engine": "RupeeYield Deterministic Cheerio Scraper (0% AI)",
-  "lastUpdatedAt": "2027-01-01T07:28:11.154Z",
-  "lastRunDurationMs": 17729,
+  "lastUpdatedAt": "2027-01-02T06:56:47.445Z",
+  "lastRunDurationMs": 17520,
   "summary": {
     "totalInstitutions": 32,
-    "liveOfficialCount": 13,
-    "liveSecondaryCount": 16,
-    "liveCount": 29,
-    "fallbackCount": 3,
-    "totalSlabs": 408,
+    "liveOfficialCount": 12,
+    "liveSecondaryCount": 15,
+    "liveCount": 27,
+    "fallbackCount": 5,
+    "totalSlabs": 398,
     "totalSpecials": 61,
     "peaks": {
       "overallGeneral": {
@@ -19,7 +19,7 @@
         "category": "SFB",
         "rate": 8.25,
         "tenureLabel": "3 years 1 day (36 months 1 day) (Maxima FD Only)",
-        "isLive": true
+        "isLive": false
       },
       "overallSenior": {
         "id": "equitas",
@@ -28,7 +28,7 @@
         "category": "SFB",
         "rate": 8.75,
         "tenureLabel": "3 years 1 day (36 months 1 day) (Maxima FD Only)",
-        "isLive": true
+        "isLive": false
       },
       "psu": {
         "id": "psb",
@@ -55,7 +55,7 @@
         "category": "Private",
         "rate": 7.5,
         "tenureLabel": "500 days – 2 years",
-        "isLive": true
+        "isLive": false
       },
       "privateSenior": {
         "id": "indusind",
@@ -64,7 +64,7 @@
         "category": "Private",
         "rate": 8,
         "tenureLabel": "2 Years to 3 Years",
-        "isLive": true
+        "isLive": false
       },
       "sfb": {
         "id": "equitas",
@@ -73,7 +73,7 @@
         "category": "SFB",
         "rate": 8.25,
         "tenureLabel": "3 years 1 day (36 months 1 day) (Maxima FD Only)",
-        "isLive": true
+        "isLive": false
       },
       "sfbSenior": {
         "id": "equitas",
@@ -82,7 +82,7 @@
         "category": "SFB",
         "rate": 8.75,
         "tenureLabel": "3 years 1 day (36 months 1 day) (Maxima FD Only)",
-        "isLive": true
+        "isLive": false
       },
       "nbfc": {
         "id": "shriram",
@@ -322,15 +322,15 @@
         "sourceLabel": "RateScan.in",
         "sourceUrl": "https://ratescan.in/bank/sbi/fixed-deposit-interest-rates/",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:53.435Z",
-        "lastSuccessAt": "2027-01-01T07:27:53.435Z",
+        "lastAttemptedAt": "2027-01-02T06:56:29.936Z",
+        "lastSuccessAt": "2027-01-02T06:56:29.936Z",
         "officialHttpStatus": null,
         "sourceHttpStatus": 200,
         "tablesFound": 2,
         "rowsParsed": 14,
-        "durationMs": 484,
-        "bytes": 635576,
-        "sha256": "1ea231b40da65a41",
+        "durationMs": 644,
+        "bytes": 511245,
+        "sha256": "d96587c2956a4aec",
         "note": "Official site unavailable (fetch failed) — live parsed 14 slabs from RateScan.in"
       }
     },
@@ -583,15 +583,15 @@
         "sourceLabel": "RateScan.in",
         "sourceUrl": "https://ratescan.in/bank/bob/fixed-deposit-interest-rates/",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:53.450Z",
-        "lastSuccessAt": "2027-01-01T07:27:53.450Z",
+        "lastAttemptedAt": "2027-01-02T06:56:29.949Z",
+        "lastSuccessAt": "2027-01-02T06:56:29.949Z",
         "officialHttpStatus": null,
         "sourceHttpStatus": 200,
         "tablesFound": 2,
         "rowsParsed": 19,
-        "durationMs": 301,
-        "bytes": 1327506,
-        "sha256": "e9cf01f1bdeded40",
+        "durationMs": 341,
+        "bytes": 1327145,
+        "sha256": "33ab6112aa2d08a7",
         "note": "Official site unavailable (fetch failed) — live parsed 19 slabs from RateScan.in"
       }
     },
@@ -863,15 +863,15 @@
         "sourceLabel": "RateScan.in",
         "sourceUrl": "https://ratescan.in/bank/pnb/fixed-deposit-interest-rates/",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:53.451Z",
-        "lastSuccessAt": "2027-01-01T07:27:53.451Z",
+        "lastAttemptedAt": "2027-01-02T06:56:29.950Z",
+        "lastSuccessAt": "2027-01-02T06:56:29.950Z",
         "officialHttpStatus": null,
         "sourceHttpStatus": 200,
         "tablesFound": 2,
         "rowsParsed": 21,
-        "durationMs": 141,
-        "bytes": 674056,
-        "sha256": "0db5c5863633f19d",
+        "durationMs": 97,
+        "bytes": 666340,
+        "sha256": "9ba50bc9d91272bc",
         "note": "Official site unavailable (fetch failed) — live parsed 21 slabs from RateScan.in"
       }
     },
@@ -1063,15 +1063,15 @@
         "sourceLabel": "BankBazaar",
         "sourceUrl": "https://www.bankbazaar.com/fixed-deposit/bank-of-maharashtra-fixed-deposit-rate.html",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:53.452Z",
-        "lastSuccessAt": "2027-01-01T07:27:53.452Z",
+        "lastAttemptedAt": "2027-01-02T06:56:29.951Z",
+        "lastSuccessAt": "2027-01-02T06:56:29.951Z",
         "officialHttpStatus": null,
         "sourceHttpStatus": 200,
         "tablesFound": 5,
         "rowsParsed": 14,
-        "durationMs": 370,
-        "bytes": 221019,
-        "sha256": "e60b9ca2ac02f44b",
+        "durationMs": 75,
+        "bytes": 220759,
+        "sha256": "f24b849bf9218db5",
         "note": "Official site unavailable (fetch failed) — live parsed 14 slabs from BankBazaar"
       }
     },
@@ -1421,14 +1421,14 @@
         "status": "live",
         "method": "psb-html-table-v1",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:53.453Z",
-        "lastSuccessAt": "2027-01-01T07:27:53.453Z",
+        "lastAttemptedAt": "2027-01-02T06:56:29.952Z",
+        "lastSuccessAt": "2027-01-02T06:56:29.952Z",
         "sourceHttpStatus": 200,
         "tablesFound": 2,
         "rowsParsed": 31,
-        "durationMs": 4762,
+        "durationMs": 4893,
         "bytes": 255500,
-        "sha256": "cbc0c19b0f8586e0",
+        "sha256": "75a0447b9c194a80",
         "note": "Parsed 31 live rate slabs directly from official HTML"
       }
     },
@@ -1581,16 +1581,16 @@
         "sourceLabel": "BankBazaar",
         "sourceUrl": "https://www.bankbazaar.com/fixed-deposit/union-bank-fixed-deposit-rate.html",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:53.454Z",
-        "lastSuccessAt": "2027-01-01T07:27:53.454Z",
-        "officialHttpStatus": null,
+        "lastAttemptedAt": "2027-01-02T06:56:29.953Z",
+        "lastSuccessAt": "2027-01-02T06:56:29.953Z",
+        "officialHttpStatus": 200,
         "sourceHttpStatus": 200,
         "tablesFound": 4,
         "rowsParsed": 11,
-        "durationMs": 342,
-        "bytes": 225546,
-        "sha256": "115d5d008555cd4a",
-        "note": "Official site unavailable (fetch failed) — live parsed 11 slabs from BankBazaar"
+        "durationMs": 2726,
+        "bytes": 225286,
+        "sha256": "eb9629c619718467",
+        "note": "Official site unavailable (Official page responded HTTP 200 (2 tables); using verified snapshot until custom parser is enabled) — live parsed 11 slabs from BankBazaar"
       }
     },
     {
@@ -1802,15 +1802,15 @@
         "sourceLabel": "BankBazaar",
         "sourceUrl": "https://www.bankbazaar.com/fixed-deposit/indian-bank-fixed-deposit-rate.html",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:54.272Z",
-        "lastSuccessAt": "2027-01-01T07:27:54.272Z",
+        "lastAttemptedAt": "2027-01-02T06:56:30.877Z",
+        "lastSuccessAt": "2027-01-02T06:56:30.877Z",
         "officialHttpStatus": 200,
         "sourceHttpStatus": 200,
         "tablesFound": 5,
         "rowsParsed": 16,
-        "durationMs": 1410,
-        "bytes": 227357,
-        "sha256": "7b71be9d69f1f6dd",
+        "durationMs": 2475,
+        "bytes": 227097,
+        "sha256": "b8b67a27a74987e6",
         "note": "Official site unavailable (Official page is JS-rendered (SPA) — no static HTML rate tables in initial response) — live parsed 16 slabs from BankBazaar"
       }
     },
@@ -2013,15 +2013,15 @@
         "sourceLabel": "Paisabazaar",
         "sourceUrl": "https://www.paisabazaar.com/fixed-deposit/bank-of-india-fd-rates/",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:54.622Z",
-        "lastSuccessAt": "2027-01-01T07:27:54.622Z",
+        "lastAttemptedAt": "2027-01-02T06:56:31.010Z",
+        "lastSuccessAt": "2027-01-02T06:56:31.010Z",
         "officialHttpStatus": 403,
         "sourceHttpStatus": 200,
         "tablesFound": 8,
         "rowsParsed": 16,
-        "durationMs": 610,
-        "bytes": 542667,
-        "sha256": "a2c75a89d2063875",
+        "durationMs": 190,
+        "bytes": 543544,
+        "sha256": "3c0c46f50403bb03",
         "note": "Official site unavailable (Official server returned HTTP 403) — live parsed 16 slabs from Paisabazaar"
       }
     },
@@ -2183,15 +2183,15 @@
         "sourceLabel": "BankBazaar",
         "sourceUrl": "https://www.bankbazaar.com/fixed-deposit/canara-bank-fixed-deposit-rate.html",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:54.646Z",
-        "lastSuccessAt": "2027-01-01T07:27:54.646Z",
+        "lastAttemptedAt": "2027-01-02T06:56:31.201Z",
+        "lastSuccessAt": "2027-01-02T06:56:31.201Z",
         "officialHttpStatus": 202,
         "sourceHttpStatus": 200,
         "tablesFound": 4,
         "rowsParsed": 12,
-        "durationMs": 408,
-        "bytes": 228835,
-        "sha256": "14205c694cfff107",
+        "durationMs": 66,
+        "bytes": 228575,
+        "sha256": "ba3d3fca9fb58a95",
         "note": "Official site unavailable (Official page is JS-rendered (SPA) — no static HTML rate tables in initial response) — live parsed 12 slabs from BankBazaar"
       }
     },
@@ -2384,15 +2384,15 @@
         "sourceLabel": "BankBazaar",
         "sourceUrl": "https://www.bankbazaar.com/fixed-deposit/iob-fixed-deposit-rate.html",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:55.056Z",
-        "lastSuccessAt": "2027-01-01T07:27:55.056Z",
+        "lastAttemptedAt": "2027-01-02T06:56:31.269Z",
+        "lastSuccessAt": "2027-01-02T06:56:31.269Z",
         "officialHttpStatus": null,
         "sourceHttpStatus": 200,
         "tablesFound": 4,
         "rowsParsed": 14,
-        "durationMs": 255,
-        "bytes": 218962,
-        "sha256": "47206634bda46fdf",
+        "durationMs": 282,
+        "bytes": 218702,
+        "sha256": "f0fb0ac7a96bfe57",
         "note": "Official site unavailable (fetch failed) — live parsed 14 slabs from BankBazaar"
       }
     },
@@ -2612,15 +2612,15 @@
         "sourceLabel": "RateScan.in",
         "sourceUrl": "https://ratescan.in/bank/central/fixed-deposit-interest-rates/",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:55.234Z",
-        "lastSuccessAt": "2027-01-01T07:27:55.234Z",
+        "lastAttemptedAt": "2027-01-02T06:56:31.841Z",
+        "lastSuccessAt": "2027-01-02T06:56:31.841Z",
         "officialHttpStatus": 200,
         "sourceHttpStatus": 200,
         "tablesFound": 2,
         "rowsParsed": 16,
-        "durationMs": 1715,
-        "bytes": 341008,
-        "sha256": "a4ad5e8fffebea06",
+        "durationMs": 1467,
+        "bytes": 341006,
+        "sha256": "02435e92bc08d1af",
         "note": "Official site unavailable (Official page responded HTTP 200 (10 tables); using verified snapshot until custom parser is enabled) — live parsed 16 slabs from RateScan.in"
       }
     },
@@ -2673,7 +2673,7 @@
       ],
       "fdSlabs": [
         {
-          "tenureLabel": "7 to 14 days",
+          "tenureLabel": "7-14 days",
           "minDays": 7,
           "maxDays": 14,
           "generalRate": 2.9,
@@ -2683,7 +2683,7 @@
           "isSpecial": false
         },
         {
-          "tenureLabel": "15 to 29 days",
+          "tenureLabel": "15-29 days",
           "minDays": 15,
           "maxDays": 29,
           "generalRate": 2.9,
@@ -2693,7 +2693,7 @@
           "isSpecial": false
         },
         {
-          "tenureLabel": "30 to 45 days",
+          "tenureLabel": "30-45 days",
           "minDays": 30,
           "maxDays": 45,
           "generalRate": 3,
@@ -2703,8 +2703,18 @@
           "isSpecial": false
         },
         {
-          "tenureLabel": "46 to 90 days",
+          "tenureLabel": "46-60 days",
           "minDays": 46,
+          "maxDays": 60,
+          "generalRate": 3.5,
+          "seniorRate": 3.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "61-90 days",
+          "minDays": 61,
           "maxDays": 90,
           "generalRate": 3.5,
           "seniorRate": 3.75,
@@ -2713,7 +2723,7 @@
           "isSpecial": false
         },
         {
-          "tenureLabel": "91 to 120 days",
+          "tenureLabel": "91-120 days",
           "minDays": 91,
           "maxDays": 120,
           "generalRate": 4.25,
@@ -2723,7 +2733,7 @@
           "isSpecial": false
         },
         {
-          "tenureLabel": "121 to 150 days",
+          "tenureLabel": "121-150 days",
           "minDays": 121,
           "maxDays": 150,
           "generalRate": 4.25,
@@ -2733,7 +2743,7 @@
           "isSpecial": false
         },
         {
-          "tenureLabel": "151 to 180 days",
+          "tenureLabel": "151-180 days",
           "minDays": 151,
           "maxDays": 180,
           "generalRate": 4.75,
@@ -2743,7 +2753,7 @@
           "isSpecial": false
         },
         {
-          "tenureLabel": "181 to 364 days",
+          "tenureLabel": "181-364 days",
           "minDays": 181,
           "maxDays": 364,
           "generalRate": 5.25,
@@ -2763,8 +2773,8 @@
           "isSpecial": false
         },
         {
-          "tenureLabel": "above 1 year to 443 days",
-          "minDays": 365,
+          "tenureLabel": "Above 1 year-443 days",
+          "minDays": 366,
           "maxDays": 443,
           "generalRate": 6.25,
           "seniorRate": 6.75,
@@ -2773,7 +2783,7 @@
           "isSpecial": false
         },
         {
-          "tenureLabel": "UCO 444 (444 days)",
+          "tenureLabel": "444 days",
           "minDays": 444,
           "maxDays": 444,
           "generalRate": 6.6,
@@ -2783,7 +2793,7 @@
           "isSpecial": true
         },
         {
-          "tenureLabel": "445 to 534 days",
+          "tenureLabel": "445 days to 534 days",
           "minDays": 445,
           "maxDays": 534,
           "generalRate": 6.25,
@@ -2793,7 +2803,7 @@
           "isSpecial": false
         },
         {
-          "tenureLabel": "UCO 535 (535 days)",
+          "tenureLabel": "535 days",
           "minDays": 535,
           "maxDays": 535,
           "generalRate": 6.85,
@@ -2803,8 +2813,18 @@
           "isSpecial": true
         },
         {
-          "tenureLabel": "536 to 999 days",
+          "tenureLabel": "536 days to 2 years",
           "minDays": 536,
+          "maxDays": 730,
+          "generalRate": 6.25,
+          "seniorRate": 6.75,
+          "superSeniorRate": null,
+          "nonCallableRate": null,
+          "isSpecial": false
+        },
+        {
+          "tenureLabel": "Above 2 years - 999 days",
+          "minDays": 731,
           "maxDays": 999,
           "generalRate": 6.25,
           "seniorRate": 6.75,
@@ -2813,7 +2833,7 @@
           "isSpecial": false
         },
         {
-          "tenureLabel": "UCO Green Deposit (1000 days)",
+          "tenureLabel": "1000 days (Green Deposit)",
           "minDays": 1000,
           "maxDays": 1000,
           "generalRate": 6.3,
@@ -2823,7 +2843,7 @@
           "isSpecial": true
         },
         {
-          "tenureLabel": "1001 to 3 years",
+          "tenureLabel": "1001 days to 3 years",
           "minDays": 1001,
           "maxDays": 1095,
           "generalRate": 6.25,
@@ -2833,7 +2853,7 @@
           "isSpecial": false
         },
         {
-          "tenureLabel": "above 3 years to 5 years",
+          "tenureLabel": "Above 3 years - 5 years",
           "minDays": 1095,
           "maxDays": 1825,
           "generalRate": 6,
@@ -2843,8 +2863,8 @@
           "isSpecial": false
         },
         {
-          "tenureLabel": "above 5 years to 1999 days",
-          "minDays": 1825,
+          "tenureLabel": "Above 5 years - 1999 days",
+          "minDays": 1826,
           "maxDays": 1999,
           "generalRate": 6,
           "seniorRate": 6.5,
@@ -2853,7 +2873,7 @@
           "isSpecial": false
         },
         {
-          "tenureLabel": "UCO Green Deposit (2000 days)",
+          "tenureLabel": "2000 days (Green Deposit)",
           "minDays": 2000,
           "maxDays": 2000,
           "generalRate": 6.3,
@@ -2863,7 +2883,7 @@
           "isSpecial": true
         },
         {
-          "tenureLabel": "2001 to 2999 days",
+          "tenureLabel": "2001 days to 2999 days",
           "minDays": 2001,
           "maxDays": 2999,
           "generalRate": 6,
@@ -2873,7 +2893,7 @@
           "isSpecial": false
         },
         {
-          "tenureLabel": "UCO Green Deposit (3000 days)",
+          "tenureLabel": "3000 days (Green Deposit)",
           "minDays": 3000,
           "maxDays": 3000,
           "generalRate": 6.3,
@@ -2883,9 +2903,9 @@
           "isSpecial": true
         },
         {
-          "tenureLabel": "above 3000 days",
-          "minDays": 3000,
-          "maxDays": 3000,
+          "tenureLabel": "Above 3000 days",
+          "minDays": 3001,
+          "maxDays": 3650,
           "generalRate": 6,
           "seniorRate": 6.5,
           "superSeniorRate": null,
@@ -2895,21 +2915,18 @@
       ],
       "effectiveDate": "07.12.2026",
       "scrapeMeta": {
-        "status": "live-secondary",
-        "method": "ratescan-uco-v1",
-        "sourceLabel": "RateScan.in",
-        "sourceUrl": "https://ratescan.in/bank/uco/fixed-deposit-interest-rates/",
+        "status": "live",
+        "method": "uco-html-table-v1",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:55.645Z",
-        "lastSuccessAt": "2027-01-01T07:27:55.645Z",
-        "officialHttpStatus": null,
+        "lastAttemptedAt": "2027-01-02T06:56:32.680Z",
+        "lastSuccessAt": "2027-01-02T06:56:32.680Z",
         "sourceHttpStatus": 200,
-        "tablesFound": 2,
-        "rowsParsed": 22,
-        "durationMs": 121,
-        "bytes": 518979,
-        "sha256": "02984919f3a4ef46",
-        "note": "Official site unavailable (Official server timed out after 12s) — live parsed 22 slabs from RateScan.in"
+        "tablesFound": 9,
+        "rowsParsed": 24,
+        "durationMs": 7757,
+        "bytes": 264660,
+        "sha256": "034099dd1a6be203",
+        "note": "Parsed 24 live rate slabs directly from official HTML"
       }
     },
     {
@@ -3156,14 +3173,14 @@
         "status": "live",
         "method": "hdfc-html-table-v1",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:55.685Z",
-        "lastSuccessAt": "2027-01-01T07:27:55.685Z",
+        "lastAttemptedAt": "2027-01-02T06:56:33.314Z",
+        "lastSuccessAt": "2027-01-02T06:56:33.314Z",
         "sourceHttpStatus": 200,
         "tablesFound": 10,
         "rowsParsed": 19,
-        "durationMs": 901,
-        "bytes": 1763547,
-        "sha256": "a33060e7c24f17c7",
+        "durationMs": 386,
+        "bytes": 1739955,
+        "sha256": "3d0de38bf92ab361",
         "note": "Parsed 19 live rate slabs directly from official HTML"
       }
     },
@@ -3342,14 +3359,14 @@
         "status": "live",
         "method": "icici-html-table-v1",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:56.592Z",
-        "lastSuccessAt": "2027-01-01T07:27:56.592Z",
+        "lastAttemptedAt": "2027-01-02T06:56:33.352Z",
+        "lastSuccessAt": "2027-01-02T06:56:33.352Z",
         "sourceHttpStatus": 200,
         "tablesFound": 2,
         "rowsParsed": 13,
-        "durationMs": 2383,
-        "bytes": 1181517,
-        "sha256": "97514e731f3f7b7c",
+        "durationMs": 1105,
+        "bytes": 1187943,
+        "sha256": "7bbaf0425d34f581",
         "note": "Parsed 13 live rate slabs directly from official HTML"
       }
     },
@@ -3489,14 +3506,14 @@
         "status": "live",
         "method": "axis-html-table-v1",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:56.966Z",
-        "lastSuccessAt": "2027-01-01T07:27:56.966Z",
+        "lastAttemptedAt": "2027-01-02T06:56:33.704Z",
+        "lastSuccessAt": "2027-01-02T06:56:33.704Z",
         "sourceHttpStatus": 200,
         "tablesFound": 2,
         "rowsParsed": 12,
-        "durationMs": 676,
-        "bytes": 767923,
-        "sha256": "4c4374b91ca47312",
+        "durationMs": 594,
+        "bytes": 760651,
+        "sha256": "c05e69d901ccc222",
         "note": "Parsed 2 live peak slabs from official HTML (+10 baseline tenures)"
       }
     },
@@ -3588,15 +3605,15 @@
         "sourceLabel": "Paisabazaar",
         "sourceUrl": "https://www.paisabazaar.com/fixed-deposit/kotak-mahindra-bank-fd-rates/",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:57.646Z",
-        "lastSuccessAt": "2027-01-01T07:27:57.646Z",
+        "lastAttemptedAt": "2027-01-02T06:56:34.302Z",
+        "lastSuccessAt": "2027-01-02T06:56:34.302Z",
         "officialHttpStatus": 200,
         "sourceHttpStatus": 200,
         "tablesFound": 7,
         "rowsParsed": 5,
-        "durationMs": 446,
-        "bytes": 531838,
-        "sha256": "21f10d1d8990416f",
+        "durationMs": 190,
+        "bytes": 531026,
+        "sha256": "a6a3112ea382a58a",
         "note": "Official site unavailable (Official page responded HTTP 200 (4 tables); using verified snapshot until custom parser is enabled) — live parsed 5 slabs from Paisabazaar"
       }
     },
@@ -3752,18 +3769,18 @@
       ],
       "effectiveDate": "12th December 2026",
       "scrapeMeta": {
-        "status": "live",
+        "status": "cached",
         "method": "idfc-html-table-v1",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:58.093Z",
+        "lastAttemptedAt": "2027-01-02T06:56:34.461Z",
         "lastSuccessAt": "2027-01-01T07:27:58.093Z",
-        "sourceHttpStatus": 200,
-        "tablesFound": 3,
+        "sourceHttpStatus": 403,
+        "tablesFound": 0,
         "rowsParsed": 11,
-        "durationMs": 1566,
-        "bytes": 2138682,
-        "sha256": "35cf219e2ae224b7",
-        "note": "Parsed 11 live rate slabs directly from official HTML"
+        "durationMs": 644,
+        "bytes": 464,
+        "sha256": "fc13e51fb17cc147",
+        "note": "Retained last live HTML scrape (Official server returned HTTP 403)"
       }
     },
     {
@@ -3968,18 +3985,18 @@
       ],
       "effectiveDate": null,
       "scrapeMeta": {
-        "status": "live",
+        "status": "cached",
         "method": "indusind-html-table-v1",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:58.220Z",
+        "lastAttemptedAt": "2027-01-02T06:56:34.493Z",
         "lastSuccessAt": "2027-01-01T07:27:58.220Z",
-        "sourceHttpStatus": 200,
-        "tablesFound": 4,
+        "sourceHttpStatus": 403,
+        "tablesFound": 0,
         "rowsParsed": 16,
-        "durationMs": 1694,
-        "bytes": 692869,
-        "sha256": "da29d548a306287f",
-        "note": "Parsed 16 live rate slabs directly from official HTML"
+        "durationMs": 960,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c14",
+        "note": "Retained last live HTML scrape (Official server returned HTTP 403)"
       }
     },
     {
@@ -4088,14 +4105,14 @@
         "status": "live",
         "method": "idbi-html-table-v1",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:58.983Z",
-        "lastSuccessAt": "2027-01-01T07:27:58.983Z",
+        "lastAttemptedAt": "2027-01-02T06:56:34.848Z",
+        "lastSuccessAt": "2027-01-02T06:56:34.848Z",
         "sourceHttpStatus": 200,
         "tablesFound": 66,
         "rowsParsed": 7,
-        "durationMs": 1713,
+        "durationMs": 2252,
         "bytes": 264755,
-        "sha256": "65263327109d5f2f",
+        "sha256": "8e60e394f98f532e",
         "note": "Parsed 7 live rate slabs directly from official HTML"
       }
     },
@@ -4256,14 +4273,14 @@
         "status": "live",
         "method": "rbl-html-table-v1",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:59.664Z",
-        "lastSuccessAt": "2027-01-01T07:27:59.664Z",
+        "lastAttemptedAt": "2027-01-02T06:56:35.105Z",
+        "lastSuccessAt": "2027-01-02T06:56:35.105Z",
         "sourceHttpStatus": 200,
         "tablesFound": 7,
         "rowsParsed": 11,
-        "durationMs": 1200,
-        "bytes": 760681,
-        "sha256": "54bf33618f63499d",
+        "durationMs": 1202,
+        "bytes": 770781,
+        "sha256": "12d2b0969716e307",
         "note": "Parsed 11 live rate slabs directly from official HTML"
       }
     },
@@ -4296,142 +4313,21 @@
           "highlights": "7.45% general / 7.95% senior callable retail FD"
         }
       ],
-      "fdSlabs": [
-        {
-          "tenureLabel": "7 days to 14 days",
-          "minDays": 7,
-          "maxDays": 14,
-          "generalRate": 2.95,
-          "seniorRate": 3.7,
-          "superSeniorRate": null,
-          "nonCallableRate": null,
-          "isSpecial": false
-        },
-        {
-          "tenureLabel": "15 days to 30 days",
-          "minDays": 15,
-          "maxDays": 30,
-          "generalRate": 2.95,
-          "seniorRate": 3.7,
-          "superSeniorRate": null,
-          "nonCallableRate": null,
-          "isSpecial": false
-        },
-        {
-          "tenureLabel": "31 days to less than 2 months",
-          "minDays": 31,
-          "maxDays": 61,
-          "generalRate": 3.45,
-          "seniorRate": 4.2,
-          "superSeniorRate": null,
-          "nonCallableRate": null,
-          "isSpecial": false
-        },
-        {
-          "tenureLabel": "2 months to less than 3 months",
-          "minDays": 61,
-          "maxDays": 91,
-          "generalRate": 4.2,
-          "seniorRate": 4.95,
-          "superSeniorRate": null,
-          "nonCallableRate": null,
-          "isSpecial": false
-        },
-        {
-          "tenureLabel": "3 months to less than 6 months",
-          "minDays": 91,
-          "maxDays": 183,
-          "generalRate": 4.2,
-          "seniorRate": 4.95,
-          "superSeniorRate": null,
-          "nonCallableRate": null,
-          "isSpecial": false
-        },
-        {
-          "tenureLabel": "6 months to less than 1 year",
-          "minDays": 183,
-          "maxDays": 365,
-          "generalRate": 4.2,
-          "seniorRate": 4.95,
-          "superSeniorRate": null,
-          "nonCallableRate": null,
-          "isSpecial": false
-        },
-        {
-          "tenureLabel": "1 year",
-          "minDays": 365,
-          "maxDays": 365,
-          "generalRate": 7,
-          "seniorRate": 7.5,
-          "superSeniorRate": null,
-          "nonCallableRate": null,
-          "isSpecial": false
-        },
-        {
-          "tenureLabel": "1 year 1 day to 1 year 9 months",
-          "minDays": 366,
-          "maxDays": 639,
-          "generalRate": 7,
-          "seniorRate": 7.5,
-          "superSeniorRate": null,
-          "nonCallableRate": null,
-          "isSpecial": false
-        },
-        {
-          "tenureLabel": "1 year 9 months 1 day to less than 2 years",
-          "minDays": 640,
-          "maxDays": 730,
-          "generalRate": 7,
-          "seniorRate": 7.5,
-          "superSeniorRate": null,
-          "nonCallableRate": null,
-          "isSpecial": false
-        },
-        {
-          "tenureLabel": "2 years to less than 3 years",
-          "minDays": 730,
-          "maxDays": 1095,
-          "generalRate": 7.45,
-          "seniorRate": 7.95,
-          "superSeniorRate": null,
-          "nonCallableRate": null,
-          "isSpecial": false
-        },
-        {
-          "tenureLabel": "3 years to less than 5 years",
-          "minDays": 1095,
-          "maxDays": 1825,
-          "generalRate": 7.25,
-          "seniorRate": 7.75,
-          "superSeniorRate": null,
-          "nonCallableRate": null,
-          "isSpecial": false
-        },
-        {
-          "tenureLabel": "5 years to up to 10 years",
-          "minDays": 1825,
-          "maxDays": 3650,
-          "generalRate": 5.85,
-          "seniorRate": 6.6,
-          "superSeniorRate": null,
-          "nonCallableRate": null,
-          "isSpecial": false
-        }
-      ],
+      "fdSlabs": [],
       "effectiveDate": null,
       "scrapeMeta": {
-        "status": "cached",
-        "method": "bandhan-html-table-v1",
+        "status": "snapshot",
+        "method": "verified-snapshot",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:27:59.941Z",
-        "lastSuccessAt": "2026-12-31T07:03:46.097Z",
-        "sourceHttpStatus": 200,
+        "lastAttemptedAt": "2027-01-02T06:56:35.453Z",
+        "lastSuccessAt": null,
+        "sourceHttpStatus": null,
         "tablesFound": 0,
-        "rowsParsed": 12,
-        "durationMs": 997,
-        "bytes": 331,
-        "sha256": "792167c84cd019f4",
-        "note": "Retained last live HTML scrape (HTML returned HTTP 200 (0 tables), but parser matched 0 slabs)"
+        "rowsParsed": 0,
+        "durationMs": 0,
+        "bytes": 0,
+        "sha256": null,
+        "note": "fetch failed — showing verified Dec 2026 disclosure snapshot"
       }
     },
     {
@@ -4599,14 +4495,14 @@
         "status": "live",
         "method": "ujjivan-html-table-v1",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:28:00.700Z",
-        "lastSuccessAt": "2027-01-01T07:28:00.700Z",
+        "lastAttemptedAt": "2027-01-02T06:56:36.312Z",
+        "lastSuccessAt": "2027-01-02T06:56:36.312Z",
         "sourceHttpStatus": 200,
         "tablesFound": 7,
         "rowsParsed": 12,
-        "durationMs": 1320,
-        "bytes": 519803,
-        "sha256": "63f87572bcdf12c0",
+        "durationMs": 1072,
+        "bytes": 519517,
+        "sha256": "30de15636a950c40",
         "note": "Parsed 12 live rate slabs directly from official HTML"
       }
     },
@@ -4710,7 +4606,7 @@
         "status": "snapshot",
         "method": "verified-snapshot",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:28:00.877Z",
+        "lastAttemptedAt": "2027-01-02T06:56:37.102Z",
         "lastSuccessAt": null,
         "sourceHttpStatus": null,
         "tablesFound": 0,
@@ -4879,15 +4775,15 @@
         "sourceLabel": "BankBazaar",
         "sourceUrl": "https://www.bankbazaar.com/fixed-deposit/au-small-finance-bank-fixed-deposit-rate.html",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:28:00.938Z",
-        "lastSuccessAt": "2027-01-01T07:28:00.938Z",
+        "lastAttemptedAt": "2027-01-02T06:56:37.386Z",
+        "lastSuccessAt": "2027-01-02T06:56:37.386Z",
         "officialHttpStatus": 403,
         "sourceHttpStatus": 200,
         "tablesFound": 3,
         "rowsParsed": 12,
-        "durationMs": 407,
-        "bytes": 222369,
-        "sha256": "4a324cc9716dc4f8",
+        "durationMs": 110,
+        "bytes": 222109,
+        "sha256": "89747db310180d97",
         "note": "Official site unavailable (Official server returned HTTP 403) — live parsed 12 slabs from BankBazaar"
       }
     },
@@ -5173,18 +5069,18 @@
       ],
       "effectiveDate": null,
       "scrapeMeta": {
-        "status": "live",
+        "status": "cached",
         "method": "equitas-jsonld-v1",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:28:01.347Z",
+        "lastAttemptedAt": "2027-01-02T06:56:37.497Z",
         "lastSuccessAt": "2027-01-01T07:28:01.347Z",
-        "sourceHttpStatus": 200,
+        "sourceHttpStatus": 403,
         "tablesFound": 0,
         "rowsParsed": 24,
-        "durationMs": 2623,
-        "bytes": 344886,
-        "sha256": "4b8e51e38ce4ab43",
-        "note": "Parsed 24 live rate slabs directly from official HTML"
+        "durationMs": 43,
+        "bytes": 312,
+        "sha256": "f1046e07e40330f3",
+        "note": "Retained last live HTML scrape (Official server returned HTTP 403)"
       }
     },
     {
@@ -5258,14 +5154,14 @@
         "status": "live",
         "method": "bajaj-html-table-v1",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:28:02.022Z",
-        "lastSuccessAt": "2027-01-01T07:28:02.022Z",
+        "lastAttemptedAt": "2027-01-02T06:56:37.540Z",
+        "lastSuccessAt": "2027-01-02T06:56:37.540Z",
         "sourceHttpStatus": 200,
         "tablesFound": 3,
         "rowsParsed": 3,
-        "durationMs": 8215,
-        "bytes": 204017,
-        "sha256": "1bdfc6963d866de3",
+        "durationMs": 171,
+        "bytes": 608262,
+        "sha256": "9847279c800cc49d",
         "note": "Parsed 3 live rate slabs directly from official HTML"
       }
     },
@@ -5331,14 +5227,14 @@
         "status": "live",
         "method": "sundaram-html-table-v1",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:28:03.971Z",
-        "lastSuccessAt": "2027-01-01T07:28:03.971Z",
+        "lastAttemptedAt": "2027-01-02T06:56:37.713Z",
+        "lastSuccessAt": "2027-01-02T06:56:37.713Z",
         "sourceHttpStatus": 200,
         "tablesFound": 37,
         "rowsParsed": 3,
-        "durationMs": 2279,
-        "bytes": 628213,
-        "sha256": "777836f3a77559a3",
+        "durationMs": 2895,
+        "bytes": 628212,
+        "sha256": "908e060c5c1ff75e",
         "note": "Parsed 3 live rate slabs directly from official HTML"
       }
     },
@@ -5451,18 +5347,18 @@
       ],
       "effectiveDate": null,
       "scrapeMeta": {
-        "status": "cached",
+        "status": "live",
         "method": "mahindra-html-table-v1",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:28:04.339Z",
-        "lastSuccessAt": "2026-12-31T07:03:50.882Z",
-        "sourceHttpStatus": 403,
-        "tablesFound": 0,
+        "lastAttemptedAt": "2027-01-02T06:56:40.443Z",
+        "lastSuccessAt": "2027-01-02T06:56:40.443Z",
+        "sourceHttpStatus": 200,
+        "tablesFound": 1,
         "rowsParsed": 8,
-        "durationMs": 236,
-        "bytes": 6028,
-        "sha256": "d2dafaf4ec8c0ccc",
-        "note": "Retained last live HTML scrape (Official server returned HTTP 403)"
+        "durationMs": 2677,
+        "bytes": 495636,
+        "sha256": "a9568524852d4cce",
+        "note": "Parsed 8 live rate slabs directly from official HTML"
       }
     },
     {
@@ -5558,15 +5454,15 @@
         "sourceLabel": "Paisabazaar",
         "sourceUrl": "https://www.paisabazaar.com/fixed-deposit/corporate-fixed-deposit/",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:28:04.532Z",
-        "lastSuccessAt": "2027-01-01T07:28:04.532Z",
+        "lastAttemptedAt": "2027-01-02T06:56:40.571Z",
+        "lastSuccessAt": "2027-01-02T06:56:40.571Z",
         "officialHttpStatus": 200,
         "sourceHttpStatus": 200,
         "tablesFound": 10,
         "rowsParsed": 5,
-        "durationMs": 1278,
-        "bytes": 531762,
-        "sha256": "2dc6d50764d24849",
+        "durationMs": 1127,
+        "bytes": 530950,
+        "sha256": "9825e7abdf339e4f",
         "note": "Official site unavailable (Official page is JS-rendered (SPA) — no static HTML rate tables in initial response) — live parsed 5 slabs from Paisabazaar"
       }
     },
@@ -5654,15 +5550,15 @@
         "sourceLabel": "Paisabazaar",
         "sourceUrl": "https://www.paisabazaar.com/fixed-deposit/corporate-fixed-deposit/",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:28:04.575Z",
-        "lastSuccessAt": "2027-01-01T07:28:04.575Z",
+        "lastAttemptedAt": "2027-01-02T06:56:40.616Z",
+        "lastSuccessAt": "2027-01-02T06:56:40.616Z",
         "officialHttpStatus": 406,
         "sourceHttpStatus": 200,
         "tablesFound": 10,
         "rowsParsed": 5,
-        "durationMs": 1293,
-        "bytes": 531762,
-        "sha256": "2f8902f223fb2c6b",
+        "durationMs": 963,
+        "bytes": 530950,
+        "sha256": "a0657efc42eaf9d5",
         "note": "Official site unavailable (Official server returned HTTP 406) — live parsed 5 slabs from Paisabazaar"
       }
     },
@@ -5738,12 +5634,12 @@
         "status": "live",
         "method": "lichfl-rsc-table-v1",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:28:05.825Z",
-        "lastSuccessAt": "2027-01-01T07:28:05.825Z",
+        "lastAttemptedAt": "2027-01-02T06:56:40.832Z",
+        "lastSuccessAt": "2027-01-02T06:56:40.832Z",
         "sourceHttpStatus": 200,
         "tablesFound": 0,
         "rowsParsed": 4,
-        "durationMs": 1487,
+        "durationMs": 1629,
         "bytes": 208877,
         "sha256": "9de23e8e970324eb",
         "note": "Parsed 4 live rate slabs directly from official HTML"
@@ -5942,15 +5838,15 @@
         "sourceLabel": "RateScan.in",
         "sourceUrl": "https://ratescan.in/post-office-savings-schemes/",
         "aiUsed": false,
-        "lastAttemptedAt": "2027-01-01T07:28:05.869Z",
-        "lastSuccessAt": "2027-01-01T07:28:05.869Z",
+        "lastAttemptedAt": "2027-01-02T06:56:41.580Z",
+        "lastSuccessAt": "2027-01-02T06:56:41.580Z",
         "officialHttpStatus": null,
         "sourceHttpStatus": 200,
         "tablesFound": 2,
         "rowsParsed": 11,
-        "durationMs": 193,
+        "durationMs": 210,
         "bytes": 89180,
-        "sha256": "8d066e4d050735e1",
+        "sha256": "57eefffe93a03785",
         "note": "Official site unavailable (fetch failed) — live parsed 11 slabs from RateScan.in"
       }
     }
